@@ -81,6 +81,32 @@
   ],
   "war_thunder": [
     {
+      "gid": "1850460852998685",
+      "title": "Get the T-34-85 (TPO-50) in the Dragon Tank Event!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852998685",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "In the 1950s, the legendary T-34-85 remained a formidable force, serving in the militaries of many nations, while designers continued to seek ways to expand its combat capabilities. In China, the time-tested 85 mm gun was supplemented by high-explosive flamethrowers mounted on the sides of the turret, transforming the classic medium tank into a true steel dragon.Get the T-34-85 (TPO-50) in the Dra...",
+      "feedlabel": "Community Announcements",
+      "date": 1796040316,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1850460852998526",
+      "title": "Three Decals for St. Andrew’s Day!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852998526",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "How's it gaun, ye weans? Today Scotland celebrates St. Andrews’ Day! We’re bringing back the Scottish Saltire decal and two brand new historical Scottish decals for you to obtain to celebrate.Get the “Curse of Scotland” and “Ad Extremum!” decals!When: From November 30th (11:00 GMT) until December 3rd (11:00 GMT). “Ad Extremum!” decal!“Curse of Scotland” decal!Task: Earn 3,000 mission points in bat...",
+      "feedlabel": "Community Announcements",
+      "date": 1796036986,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
       "gid": "1850460852992308",
       "title": "Screenshot Competition – Art in Motion!",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852992308",
@@ -136,35 +162,6 @@
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 236390
-    },
-    {
-      "gid": "1850460852985021",
-      "title": "Testing Submarines in War Thunder!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852985021",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Commanders! Submarines from the Kriegsmarine and the U.S. Navy have been placed under your command. Take part in testing this long-awaited new class of vessels in War Thunder and enjoy a unique experience. All hands, man your battle stations!When: From November 26th (11:00 GMT) until November 30th (11:00 GMT).Where: Events and Tournaments → Submarine Testing.Please note that this is a preliminary ...",
-      "feedlabel": "Community Announcements",
-      "date": 1795691161,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1850460852981700",
-      "title": "Update 2.61.0.42",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852981700",
-      "is_external_url": true,
-      "author": "magazine2",
-      "contents": "AircraftPBY-5A Catalina — the 350 lb AN-MK44 depth charge has been added.He 111 H-16 — the 250 kg SC250 J/A depth charge has been added.An issue where the camera tracking a falling bomb could rotate if the player’s aircraft happened to be falling and spinning at the same time has been fixed.An issue where the camera tracking the vehicle that destroyed the player would be positioned incorrectly and...",
-      "feedlabel": "Community Announcements",
-      "date": 1795621159,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390,
-      "tags": [
-        "patchnotes"
-      ]
     }
   ],
   "dead_by_daylight": [
