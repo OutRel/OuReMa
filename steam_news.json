@@ -81,6 +81,32 @@
   ],
   "war_thunder": [
     {
+      "gid": "1851095567568690",
+      "title": "Dragon Tank: T-34-85 (TPO-50) — Flames!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568690",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "The main vehicle reward in the Dragon Tank event is a Chinese T-34-85, featuring flamethrowers mounted on its turret!Introducing the T-34-85 (TPO-50)!Meet this flamethrower-equipped variant of the Soviet T-34-85 medium tank, featuring heavy high-explosive flamethrowers mounted on the turret. This is the new Chinese T-34-85 (TPO-50) tank, which you can earn by completing tasks in the Dragon Tank ev...",
+      "feedlabel": "Community Announcements",
+      "date": 1796220972,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1851095567568531",
+      "title": "The 2026 Season Team Packs Are Here!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568531",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "The 2026 season is coming to an end! After a season filled with excitement, intense competition, and unforgettable moments, eight teams have proven their skills and secured their place in the Grand Finals!Once again, in collaboration with these teams, we’ve created a collection of exclusive Team Packs featuring their identities and colors!Each Team Pack includes:A unique Aircraft CamouflageA uniqu...",
+      "feedlabel": "Community Announcements",
+      "date": 1796218574,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
       "gid": "1850460853003822",
       "title": "Work-In-Progress: Leopard A3A1",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003822",
@@ -133,33 +159,14 @@
       "date": 1796040316,
       "feedname": "steam_community_announcements",
       "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1850460852998526",
-      "title": "Three Decals for St. Andrew’s Day!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852998526",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "How's it gaun, ye weans? Today Scotland celebrates St. Andrews’ Day! We’re bringing back the Scottish Saltire decal and two brand new historical Scottish decals for you to obtain to celebrate.Get the “Curse of Scotland” and “Ad Extremum!” decals!When: From November 30th (11:00 GMT) until December 3rd (11:00 GMT). “Ad Extremum!” decal!“Curse of Scotland” decal!Task: Earn 3,000 mission points in bat...",
-      "feedlabel": "Community Announcements",
-      "date": 1796036986,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1850460852992308",
-      "title": "Screenshot Competition – Art in Motion!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852992308",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "{STEAM_CLAN_IMAGE}/4649813/d66fbf64694823ff8108572f51a5f97fb097c0db.png Welcome to the 252nd War Thunder Steam Screenshot Competition! Thanks for all of your awesome screenshots last week! This week is your chance to display any cool new decals you’ve earned, decorators, or to showcase custom skins that you enjoy. You can submit anything you would like from historic creations, something from your ...",
-      "feedlabel": "Community Announcements",
-      "date": 1795843802,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
+      "appid": 236390,
+      "tags": [
+        "mod_reviewed",
+        "ModAct_773020726_1796042201_0",
+        "ModAct_1415716708_1796197049_4",
+        "ModAct_1847323374_1796221743_4",
+        "mod_require_rereview"
+      ]
     }
   ],
   "dead_by_daylight": [
