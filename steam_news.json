@@ -1,6 +1,19 @@
 {
   "7_days_to_die": [
     {
+      "gid": "1851095567579575",
+      "title": "For Rust's 13th birthday, the survival game gets a new subscription, a tech-tree shakeup, and tattoos",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1851095567579575",
+      "is_external_url": true,
+      "author": "editor@pcgamesn.com",
+      "contents": "The Rust Skin Deep update adds a premium subscription to the survival game, plus tattoos, a meta shakeup, rain effects, and a new engine. Read the full story on PCGamesN: <a href=\"https://www.pcgamesn.com/rust/update-skin-deep-patch-notes\">For Rust's 13th birthday, the survival game gets a new subscription, a tech-tree shakeup, and tattoos</a> ",
+      "feedlabel": "PCGamesN",
+      "date": 1796405587,
+      "feedname": "PCGamesN",
+      "feed_type": 0,
+      "appid": 252490
+    },
+    {
       "gid": "1851095567574560",
       "title": "SKIN DEEP",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567574560",
@@ -64,22 +77,68 @@
       "feedname": "PCGamesN",
       "feed_type": 0,
       "appid": 252490
-    },
-    {
-      "gid": "1845383656383732",
-      "title": "That's some fiiiiine lookin' milk, but Rust devs warn that 'cream is a more powerful consumable'",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1845383656383732",
-      "is_external_url": true,
-      "author": "Christopher Livingston",
-      "contents": "On the heels of Facepunch Studios adding <a href=\"https://www.pcgamer.com/software/garry-newman-adds-necks-to-his-neckless-characters-because-the-lack-of-necks-comes-up-consistently-in-our-many-many-many-negative-reviews/\" target=\"_blank\">necks to s&box</a> it has now also added <a href=\"https://rust.facepunch.com/news/livestock#Milk\" target=\"_blank\">milk to Rust</a>. <a href=\"https://www.pcgamer.com/games/survival-crafting/thats-some-fiiiiine-lookin-milk-but-rust-devs-warn-that-cream-is-a-more-powerful-consumable/#section-footnotes\"><strong>*️⃣</strong></a>.. <a href=\"https://www.pcgamer.com/games/survival-crafting/thats-some-fiiiiine-lookin-milk-but-rust-devs-warn-that-cream-is-a-more-powerful-consumable/?utm_source=steam&utm_medium=referral\" target=\"_blank\">Read more.</a>",
-      "feedlabel": "PC Gamer",
-      "date": 1790881752,
-      "feedname": "PC Gamer",
-      "feed_type": 0,
-      "appid": 252490
     }
   ],
   "war_thunder": [
+    {
+      "gid": "1851095567578295",
+      "title": "F-35A: Fifth Generation",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567578295",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Meet the first fifth-generation fighter in War Thunder, the F-35A Lightning II, one of the best combat aircraft in the world!F-35A: A Jet Fighter for the United States, Germany, Great Britain, Japan, Italy, France, and Sweden at Rank IXF-35I Adir: A Jet Fighter for Israel at Rank IXAt a glance:Excellent flight performanceUp to 12 AMRAAM ARH missiles and the new AIM-9X Block II air-to-air missiles ...",
+      "feedlabel": "Community Announcements",
+      "date": 1796393714,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1851095567577524",
+      "title": "85 Years Since the Soviet Counteroffensive in the Battle of Moscow!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577524",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "December 5th 1941 marked a turning point in the history of the Second World War: the advance of German forces near Moscow was halted, and the USSR launched a counteroffensive. The Red Army inflicted the first strategic defeat upon the Wehrmacht causing Operation Barbarossa to fail.Get a player icon!“Ivan Vasilievich Panfilov” player iconWhen: December 4th (11:00 GMT) until December 7th (11:00 GMT)...",
+      "feedlabel": "Community Announcements",
+      "date": 1796382515,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1851095567577064",
+      "title": "Submarine Testing in Naval Enduring Confrontation!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577064",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Commanders! At your request, submarines are being dispatched to engage convoys in Naval Enduring Confrontation!When: December 4th (9:00 GMT) until December 7th (9:00 GMT).Where: Events and Tournaments → Enduring Confrontation: Submarine Testing.Please note that this is a preliminary test of submarines and related mechanics. We welcome your feedback, as it will be a great help to us during the deve...",
+      "feedlabel": "Community Announcements",
+      "date": 1796375314,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1851095567577048",
+      "title": "Update 2.61.0.63",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577048",
+      "is_external_url": true,
+      "author": "Yuki",
+      "contents": "Naval VesselsThe size parameters of depth charges have been corrected, they now sink faster.Sonars have been added to all ships which real-life counterparts had sonars. Submarine TestingAllied ships indication has been added to the hydrophone.Control hints have been added to the hydrophone.Submarines’ overestimated resistance against artillery shells has been reduced.The delay before re-submerging...",
+      "feedlabel": "Community Announcements",
+      "date": 1796375060,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390,
+      "tags": [
+        "patchnotes",
+        "mod_reviewed",
+        "ModAct_1294976491_1796378578_0",
+        "ModAct_1425146861_1796387604_4",
+        "mod_require_rereview"
+      ]
+    },
     {
       "gid": "1851095567575417",
       "title": "War Thunder получила трейлер крупного обновления Spectre 35",
@@ -102,63 +161,6 @@
       "contents": "Introducing the next major update trailer for War Thunder: Spectre 35! ",
       "feedlabel": "Community Announcements",
       "date": 1796333280,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1851095567573797",
-      "title": "40 New Camouflages Now Available in the WTCS Trophy VII!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573797",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Introducing the WTCS Trophy VII, featuring 40 camouflages by authors from WT.Live! This new trophy contains 40 camouflages for a range of vehicles, both for ground and air vehicles in fictional or semi-historical styles. Within this trophy we have covered some of the latest additions to War Thunder, including premium and popular tech tree vehicles.Contents of the Trophy VIICoupons for rare vehicle...",
-      "feedlabel": "Community Announcements",
-      "date": 1796314932,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1851095567573178",
-      "title": "Improvements to Tank Ammunition Loadouts Before Battle!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573178",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Today, we’re covering improvements to the pre-battle ammunition selection process, including tips on the best shells to use, recommended shell counts, and how to distribute them across your vehicle’s ammo racks using the X-ray view!Choosing the right type and quantity of shells before a battle is a crucial part of preparing for any tank engagement. In the past this could be tricky, as newcomers of...",
-      "feedlabel": "Community Announcements",
-      "date": 1796306697,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1851095567572532",
-      "title": "Pre-order: Mirage 2000-9EAD",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572532",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Today, pre-orders for the French Mirage 2000-9EAD have started!Pre-order - Mirage 2000-9EAD PackTo get to the Gaijin Store through Steam, go to the in-game hangar > Shop > Online Store.This pack includes:Mirage 2000-9EAD (Rank VIII, France)Premium account for 30 days3000 Golden EaglesPre-order bonus: unique “Wings of the Desert” title Pre-order bonus: unique “Desert Falcon” decal 79.99The Mirage 2...",
-      "feedlabel": "Community Announcements",
-      "date": 1796296260,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390,
-      "tags": [
-        "mod_reviewed",
-        "ModAct_1866137740_1796296635_0",
-        "mod_require_rereview"
-      ]
-    },
-    {
-      "gid": "1851095567568690",
-      "title": "Dragon Tank: T-34-85 (TPO-50) — Flames!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568690",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "The main vehicle reward in the Dragon Tank event is a Chinese T-34-85, featuring flamethrowers mounted on its turret!Introducing the T-34-85 (TPO-50)!Meet this flamethrower-equipped variant of the Soviet T-34-85 medium tank, featuring heavy high-explosive flamethrowers mounted on the turret. This is the new Chinese T-34-85 (TPO-50) tank, which you can earn by completing tasks in the Dragon Tank ev...",
-      "feedlabel": "Community Announcements",
-      "date": 1796220972,
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 236390
@@ -336,6 +338,19 @@
   ],
   "palworld": [
     {
+      "gid": "1851095567576920",
+      "title": "Palworld Side by Side update launches December 15",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851095567576920",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Palworld: Side by Side, the version 1.1 update for the open-world survival crafting and monster-collecting game Palworld, will launch on December 15, 2026. Read the full article here: https://www.gamingonlinux.com/2026/12/palworld-side-by-side-update-launches-december-15/ ",
+      "feedlabel": "GamingOnLinux",
+      "date": 1796372348,
+      "feedname": "GamingOnLinux",
+      "feed_type": 0,
+      "appid": 1623730
+    },
+    {
       "gid": "1851095567576633",
       "title": "Palworld получит обновление Side by Side 15 декабря - игроки смогут завербовать боссов башен",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567576633",
@@ -403,19 +418,6 @@
         "steam_award_nomination_request",
         "mod_hide_library_overview"
       ]
-    },
-    {
-      "gid": "1849827110427762",
-      "title": "Pocketpair устроила офисный праздник в честь выхода GTA 6 с суши и игровыми консолями",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110427762",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Разработчики из Pocketpair решили отметить выход GTA 6 необычным корпоративным мероприятием. Компания объявила этот день собственным праздником, организовав в офисе вечеринку для сотрудников, которые захотели присоединиться к торжеству. Для гостей подготовили угощения, включая суши и напитки, а также возможность поиграть в GTA 6 прямо на рабочем месте. Судя по опубликованным фотографиям, часть сот...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1795082079,
-      "feedname": "PlayGround.ru - официальная группа",
-      "feed_type": 0,
-      "appid": 1623730
     }
   ]
 }
