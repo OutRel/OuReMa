@@ -1,6 +1,19 @@
 {
   "7_days_to_die": [
     {
+      "gid": "1851095567574560",
+      "title": "SKIN DEEP",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567574560",
+      "is_external_url": true,
+      "author": "Errn",
+      "contents": "THIRTEEN YEARS OF RUSTThirteen years ago, Rust on PC was just a scrappy experiment - a bare-bones survival sandbox (with zombies!) where a rock, a torch, and sheer stubbornness were all you had between you and a potentially very bad time on the beach. Looking at the game today, it is wild to see how far those early builds have come - and even wilder to realize how much of it has been shaped by you...",
+      "feedlabel": "Community Announcements",
+      "date": 1796323237,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 252490
+    },
+    {
       "gid": "1850460852986192",
       "title": "Facepunch отложила платную кастомизацию персонажей в Rust из-за опасений за единообразие внешности",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852986192",
@@ -64,22 +77,79 @@
       "feedname": "PC Gamer",
       "feed_type": 0,
       "appid": 252490
-    },
-    {
-      "gid": "1845383656383226",
-      "title": "LIVESTOCK",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656383226",
-      "is_external_url": true,
-      "author": "Errn",
-      "contents": "LIVESTOCKThis patch we are introducing cows and sheep.What resources can THEY GIVE?Both produce dung, cows produce milk, and sheep produce wool.They can also be harvested for meat, bones and leather like any other animal.Additionally, you can sell a grown animal to an NPC in the ranch.How to set up a farm?There are multiple ways to capture wild livestock, some more efficient than others, but they ...",
-      "feedlabel": "Community Announcements",
-      "date": 1790875901,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 252490
     }
   ],
   "war_thunder": [
+    {
+      "gid": "1851095567575417",
+      "title": "War Thunder получила трейлер крупного обновления Spectre 35",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567575417",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Gaijin Entertainment представила трейлер следующего крупного обновления для War Thunder под названием Spectre 35. Ролик опубликован на официальном YouTube-канале игры 4 декабря. В трейлере разработчики показали кадры будущего обновления под музыкальное сопровождение Papa Roach — «Last Resort» (MM Remix) и композиции «Matushka Ultrafunk». Подробный список нововведений и дата выхода Spectre 35 в пре...",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1796336538,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 236390
+    },
+    {
+      "gid": "1851095567575149",
+      "title": "\"Spectre 35\" Update Trailer!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575149",
+      "is_external_url": true,
+      "author": "Yuki",
+      "contents": "Introducing the next major update trailer for War Thunder: Spectre 35! ",
+      "feedlabel": "Community Announcements",
+      "date": 1796333280,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1851095567573797",
+      "title": "40 New Camouflages Now Available in the WTCS Trophy VII!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573797",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Introducing the WTCS Trophy VII, featuring 40 camouflages by authors from WT.Live! This new trophy contains 40 camouflages for a range of vehicles, both for ground and air vehicles in fictional or semi-historical styles. Within this trophy we have covered some of the latest additions to War Thunder, including premium and popular tech tree vehicles.Contents of the Trophy VIICoupons for rare vehicle...",
+      "feedlabel": "Community Announcements",
+      "date": 1796314932,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1851095567573178",
+      "title": "Improvements to Tank Ammunition Loadouts Before Battle!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573178",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Today, we’re covering improvements to the pre-battle ammunition selection process, including tips on the best shells to use, recommended shell counts, and how to distribute them across your vehicle’s ammo racks using the X-ray view!Choosing the right type and quantity of shells before a battle is a crucial part of preparing for any tank engagement. In the past this could be tricky, as newcomers of...",
+      "feedlabel": "Community Announcements",
+      "date": 1796306697,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1851095567572532",
+      "title": "Pre-order: Mirage 2000-9EAD",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572532",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Today, pre-orders for the French Mirage 2000-9EAD have started!Pre-order - Mirage 2000-9EAD PackTo get to the Gaijin Store through Steam, go to the in-game hangar > Shop > Online Store.This pack includes:Mirage 2000-9EAD (Rank VIII, France)Premium account for 30 days3000 Golden EaglesPre-order bonus: unique “Wings of the Desert” title Pre-order bonus: unique “Desert Falcon” decal 79.99The Mirage 2...",
+      "feedlabel": "Community Announcements",
+      "date": 1796296260,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390,
+      "tags": [
+        "mod_reviewed",
+        "ModAct_1866137740_1796296635_0",
+        "mod_require_rereview"
+      ]
+    },
     {
       "gid": "1851095567568690",
       "title": "Dragon Tank: T-34-85 (TPO-50) — Flames!",
@@ -92,84 +162,22 @@
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 236390
-    },
-    {
-      "gid": "1851095567568531",
-      "title": "The 2026 Season Team Packs Are Here!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568531",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "The 2026 season is coming to an end! After a season filled with excitement, intense competition, and unforgettable moments, eight teams have proven their skills and secured their place in the Grand Finals!Once again, in collaboration with these teams, we’ve created a collection of exclusive Team Packs featuring their identities and colors!Each Team Pack includes:A unique Aircraft CamouflageA uniqu...",
-      "feedlabel": "Community Announcements",
-      "date": 1796218574,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1850460853003822",
-      "title": "Work-In-Progress: Leopard A3A1",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003822",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Say hallo to a new early Leopard! It’s about time a new MBT joined the lineup in Rank V, and you can look forward to playing it in the next major update!Leopard A3A1: An MBT for Germany at Rank VAt a glance:New welded turretFully stabilizedHigh mobilityNo APFSDS ammoIntroducing the Leopard A3A1The Leopard A3A1 is a further development of the classic early Leopard, it may not have the same moderniz...",
-      "feedlabel": "Community Announcements",
-      "date": 1796137530,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1850460853003545",
-      "title": "Update 2.61.0.55",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003545",
-      "is_external_url": true,
-      "author": "magazine2",
-      "contents": "AircraftAn issue where missiles could appear behind the aircraft at the moment of launch has been fixed. (Report). Ground VehiclesAn issue where barrel-launched ATGMs could pass through obstacles if fired while positioned right up against them has been fixed. (Report). Naval VesselsZ43 — a bug where the guns would fire with an incorrect lead in Arcade Battles has been fixed. OtherAn issue that cou...",
-      "feedlabel": "Community Announcements",
-      "date": 1796133510,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390,
-      "tags": [
-        "patchnotes"
-      ]
-    },
-    {
-      "gid": "1850460853002874",
-      "title": "USS Juneau (CLAA-119): Anti-Air Avenger",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002874",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Please welcome USS Juneau! This classic and versatile light cruiser will be making her way to War Thunder in the next major update!USS Juneau: A Light Cruiser for the USA at Rank IVAt a glance:Rapid-fire 127 mm gunsWell-protected magazinesGreat anti-air performanceLow penetration powerIntroducing JuneauFor those of you who are already acquainted with USS Atlanta, Juneau will seem rather familiar. ...",
-      "feedlabel": "Community Announcements",
-      "date": 1796121214,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1850460852998685",
-      "title": "Get the T-34-85 (TPO-50) in the Dragon Tank Event!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852998685",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "In the 1950s, the legendary T-34-85 remained a formidable force, serving in the militaries of many nations, while designers continued to seek ways to expand its combat capabilities. In China, the time-tested 85 mm gun was supplemented by high-explosive flamethrowers mounted on the sides of the turret, transforming the classic medium tank into a true steel dragon.Get the T-34-85 (TPO-50) in the Dra...",
-      "feedlabel": "Community Announcements",
-      "date": 1796040316,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390,
-      "tags": [
-        "mod_reviewed",
-        "ModAct_773020726_1796042201_0",
-        "ModAct_1415716708_1796197049_4",
-        "ModAct_1847323374_1796221743_4",
-        "mod_require_rereview"
-      ]
     }
   ],
   "dead_by_daylight": [
+    {
+      "gid": "1851095567572082",
+      "title": "Dead by Daylight переделала образ 2B из NieR: Automata после критики игроков - обновлённый костюм стал ближе к оригиналу",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567572082",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Behaviour Interactive выпустила патч 10.3.1 для Dead by Daylight, в котором не только исправила ряд ошибок и добавила новые возможности, но и переработала легендарный костюм 2B для Фэн Мин. Разработчики изменили внешний вид героини после недовольства поклонников NieR: Automata, посчитавших первоначальную версию слишком далёкой от оригинального дизайна. Костюм появился в игре 6 октября вместе с обл...",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1796287295,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 381210
+    },
     {
       "gid": "1850460853004040",
       "title": "10.3.1 | Bugfix Patch",
@@ -234,22 +242,22 @@
       "feedname": "PlayGround.ru - официальная группа",
       "feed_type": 0,
       "appid": 381210
-    },
-    {
-      "gid": "1849827110447019",
-      "title": "10.3.0 | Terrifier Patch Notes",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110447019",
-      "is_external_url": true,
-      "author": "rblanchard_bhvr",
-      "contents": "ContentNew Killer: The TerrifierPOWER: BAG OF TOYS Hold the Ability Button to open the Bag of Toys and choose from 2 Toys. New Toys are randomly available each time the bag is opened. Closing the bag triggers a 10s cooldown. SPECIAL ITEMS: TOYS Each Toy is single-use. Acid Bottle Hold Power Button to aim, then press Attack Button to throw an Acid Bottle which breaks on impact, creating an Acid Pud...",
-      "feedlabel": "Community Announcements",
-      "date": 1795539699,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 381210
     }
   ],
   "conan_exiles": [
+    {
+      "gid": "1851095567575616",
+      "title": "Conan Exiles завершила объединение консольных серверов перед запуском Enhanced",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567575616",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Разработчики Conan Exiles сообщили, что слияние консольных серверов завершено. Теперь игроки могут войти на объединённые серверы. В обращении к игрокам студия поблагодарила их за терпение, пока шла работа над этим процессом. Слияние связано с анонсом Conan Exiles Enhanced для PlayStation 5 и Xbox Series X|S и началом работы над консольной серверной инфраструктурой. Подробности о том, какие именно ...",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1796333794,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 440900
+    },
     {
       "gid": "1850460853003892",
       "title": "New in the Bazaar: The City of Sorcerers",
@@ -324,22 +332,35 @@
       "tags": [
         "patchnotes"
       ]
-    },
-    {
-      "gid": "1849192144183566",
-      "title": "В Conan Exiles вышло дополнение с разломами и поисками Акхамета",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849192144183566",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Funcom выпустила для Conan Exiles новое дополнение к сурвайвл-экшену в открытом мире. Игрокам доступны сложные Разломы, награды и масштабный поиск Акхамета. Контент продолжает историю Legacy of the Giant Kings и предлагает отправиться в опасные испытания ради ценных трофеев. Также набор People of the Dragon Pack пополняет строительство средневековыми элементами: высокими шпилями, укреплёнными окна...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1794498617,
-      "feedname": "PlayGround.ru - официальная группа",
-      "feed_type": 0,
-      "appid": 440900
     }
   ],
   "palworld": [
+    {
+      "gid": "1851095567576633",
+      "title": "Palworld получит обновление Side by Side 15 декабря - игроки смогут завербовать боссов башен",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567576633",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Pocketpair объявила дату выхода крупного обновления 1.1 для Palworld. Апдейт под названием Side by Side станет доступен 15 декабря и добавит в игру несколько нововведений. Одно из самых заметных изменений уже показали в новом трейлере: теперь игроки смогут вербовать боссов башен в качестве союзников. Речь идёт о знакомых персонажах, с которыми раньше приходилось сталкиваться в качестве противников...",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1796366405,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 1623730
+    },
+    {
+      "gid": "1851095567575831",
+      "title": "Palworld: Side by Side Arrives December 15!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575831",
+      "is_external_url": true,
+      "author": "pocketpair_admin",
+      "contents": "Pal Tamers!Palworld's upcoming v1.1 update, Side by Side, is coming on December 15!Among the new additions coming with this update, you'll finally be able to recruit the tower bosses as allies!We've released a new update announcement trailer featuring Zoe and some other familiar faces. Check it out below!▼Palworld: Side by Side - Update Announcement Trailer■ Update Celebration Sale – 30% OFF!To ce...",
+      "feedlabel": "Community Announcements",
+      "date": 1796346027,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 1623730
+    },
     {
       "gid": "1850460853004649",
       "title": "Palworld покорила новую вершину в Steam: 99% положительных оценок в 14 тысячах свежих обзоров",
@@ -392,32 +413,6 @@
       "contents": "Разработчики из Pocketpair решили отметить выход GTA 6 необычным корпоративным мероприятием. Компания объявила этот день собственным праздником, организовав в офисе вечеринку для сотрудников, которые захотели присоединиться к торжеству. Для гостей подготовили угощения, включая суши и напитки, а также возможность поиграть в GTA 6 прямо на рабочем месте. Судя по опубликованным фотографиям, часть сот...",
       "feedlabel": "PlayGround.ru - официальная группа",
       "date": 1795082079,
-      "feedname": "PlayGround.ru - официальная группа",
-      "feed_type": 0,
-      "appid": 1623730
-    },
-    {
-      "gid": "1849827110423022",
-      "title": "Pocketpair решила не конкурировать с GTA 6 за внимание игроков - новости о будущем Palworld подождут",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110423022",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Pocketpair пока не спешит раскрывать подробности следующих обновлений Palworld и Palfarm. Причина, по словам руководителя отдела коммуникаций и издательской деятельности студии Джона Бакли, довольно проста: накануне выхода Grand Theft Auto 6 любые другие игровые анонсы рискуют остаться без внимания. Поэтому разработчики предпочитают переждать самый громкий релиз ноября, хотя такое молчание уже нач...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1794985054,
-      "feedname": "PlayGround.ru - официальная группа",
-      "feed_type": 0,
-      "appid": 1623730
-    },
-    {
-      "gid": "1847920302237476",
-      "title": "Pocketpair объяснила, почему считает себя инди-студией даже после успеха Palworld",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1847920302237476",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Разработчик Palworld Pocketpair не собирается отказываться от статуса инди-студии, несмотря на стремительный рост компании и аудиторию игры, достигшую в этом году 40 миллионов человек. По мнению руководителя отдела издательской деятельности и коммуникаций Джона «Бакки» Бакли, независимость определяется не количеством сотрудников и заработанными деньгами, а прежде всего свободой принимать творчески...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1793343306,
       "feedname": "PlayGround.ru - официальная группа",
       "feed_type": 0,
       "appid": 1623730
