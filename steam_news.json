@@ -81,6 +81,45 @@
   ],
   "war_thunder": [
     {
+      "gid": "1851095567589205",
+      "title": "The War Thunder forum, home to so many fun, informative leaks of classified military intelligence, is closing at the end of the year",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1851095567589205",
+      "is_external_url": true,
+      "author": "Andy Chalk",
+      "contents": "Gaijin Entertainment has announced that the official <a href=\"https://www.pcgamer.com/war-thunder/\" target=\"_blank\">War Thunder</a> forums will be switched to read-only mode on December 28, and \"removed entirely\" on February 8, 2027... <a href=\"https://www.pcgamer.com/games/sim/the-war-thunder-forum-home-to-so-many-fun-informative-leaks-of-classified-military-intelligence-is-closing-at-the-end-of-the-year/?utm_source=steam&utm_medium=referral\" target=\"_blank\">Read more.</a>",
+      "feedlabel": "PC Gamer",
+      "date": 1796681231,
+      "feedname": "PC Gamer",
+      "feed_type": 0,
+      "appid": 236390
+    },
+    {
+      "gid": "1851095567587489",
+      "title": "Su-35S: The Threshold of Generations",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567587489",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Today we’re talking about the most advanced member of the Su-27 family, the Su-35S multirole fighter!Su-35S: A Jet Fighter for the USSR / RF at Rank IXAt a glance:Excellent performance characteristicsThrust-vectoring enginesAdvanced weaponry, including new R-74M2 missiles with matrix-type seekers and a radio datalinkOnboard defensive suiteIntroducing the Su-35S!The Su-35S is a single-seat, multi-r...",
+      "feedlabel": "Community Announcements",
+      "date": 1796652416,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1851095567586952",
+      "title": "The Vijayanta at a Discount for Indian Armed Forces Flag Day!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567586952",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Every year on December 7th, a public fundraising campaign is held in India to support the country’s armed forces, a tradition that has existed since 1949. The funds raised are used for the medical treatment of those wounded in combat, for programs to retrain military personnel for civilian careers, and to provide support to the families of the fallen. This day also serves as an occasion to honor t...",
+      "feedlabel": "Community Announcements",
+      "date": 1796641350,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
       "gid": "1851095567580790",
       "title": "Screenshot Competition – The Final Flash!",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580790",
@@ -117,52 +156,6 @@
       "date": 1796382515,
       "feedname": "steam_community_announcements",
       "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1851095567577064",
-      "title": "Submarine Testing in Naval Enduring Confrontation!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577064",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Commanders! At your request, submarines are being dispatched to engage convoys in Naval Enduring Confrontation!When: December 4th (9:00 GMT) until December 7th (9:00 GMT).Where: Events and Tournaments → Enduring Confrontation: Submarine Testing.Please note that this is a preliminary test of submarines and related mechanics. We welcome your feedback, as it will be a great help to us during the deve...",
-      "feedlabel": "Community Announcements",
-      "date": 1796375314,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1851095567577048",
-      "title": "Update 2.61.0.63",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577048",
-      "is_external_url": true,
-      "author": "Yuki",
-      "contents": "Naval VesselsThe size parameters of depth charges have been corrected, they now sink faster.Sonars have been added to all ships which real-life counterparts had sonars. Submarine TestingAllied ships indication has been added to the hydrophone.Control hints have been added to the hydrophone.Submarines’ overestimated resistance against artillery shells has been reduced.The delay before re-submerging...",
-      "feedlabel": "Community Announcements",
-      "date": 1796375060,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390,
-      "tags": [
-        "patchnotes",
-        "mod_reviewed",
-        "ModAct_1294976491_1796378578_0",
-        "ModAct_1425146861_1796387604_4",
-        "mod_require_rereview"
-      ]
-    },
-    {
-      "gid": "1851095567575417",
-      "title": "War Thunder получила трейлер крупного обновления Spectre 35",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567575417",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Gaijin Entertainment представила трейлер следующего крупного обновления для War Thunder под названием Spectre 35. Ролик опубликован на официальном YouTube-канале игры 4 декабря. В трейлере разработчики показали кадры будущего обновления под музыкальное сопровождение Papa Roach — «Last Resort» (MM Remix) и композиции «Matushka Ultrafunk». Подробный список нововведений и дата выхода Spectre 35 в пре...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1796336538,
-      "feedname": "PlayGround.ru - официальная группа",
-      "feed_type": 0,
       "appid": 236390
     }
   ],
@@ -248,6 +241,19 @@
   ],
   "conan_exiles": [
     {
+      "gid": "1851095567587605",
+      "title": "Conan Exiles Enhanced Community Update - December 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567587605",
+      "is_external_url": true,
+      "author": "Dune: Awakening",
+      "contents": "Hey Exiles, Welcome to the final Community Update of 2026!  This has been one of the biggest years in Conan Exiles' history. With the release of the enhanced version, you reached a milestone that we haven't seen in over four years. With over 40,000 concurrent players on Steam, Exiles are returning to explore, build, and survive in the visually stunning Exiled Lands. We’ve received new free content...",
+      "feedlabel": "Community Announcements",
+      "date": 1796654020,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 440900
+    },
+    {
       "gid": "1851095567575616",
       "title": "Conan Exiles завершила объединение консольных серверов перед запуском Enhanced",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567575616",
@@ -312,22 +318,6 @@
       "contents": "Greetings Exiles, After yesterday's rollback from hotfix 3.1.1 to patch 3.1.0, we are re-releasing hotfix 3.1.1 with the previous fixes plus these additions: Fixed the versioning mismatch that was causing the game to display the 'client outdated' error.Doubled the xp and harvesting multiplier on all official servers until 19th of November. Thank you for all your patience and understanding while we...",
       "feedlabel": "Community Announcements",
       "date": 1794748023,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 440900,
-      "tags": [
-        "patchnotes"
-      ]
-    },
-    {
-      "gid": "1849458702684414",
-      "title": "November Hotfix 3.1.1",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702684414",
-      "is_external_url": true,
-      "author": "Dana",
-      "contents": "Greetings Exiles, We have a hotfix (3.1.1) today addressing the BattlEye crashing that has been affecting all servers along with a couple other issues. Fixed the BattlEye server crashes and clients failing to register. Fixed some Cimmerian bundle items that were not being granted properly. Added translations for Akhamet’s dialog.",
-      "feedlabel": "Community Announcements",
-      "date": 1794684027,
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 440900,
