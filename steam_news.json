@@ -81,6 +81,19 @@
   ],
   "war_thunder": [
     {
+      "gid": "1851095567592771",
+      "title": "The War Thunder forums are soon to close, which I'm sure will definitely stop classified military documents being posted on the new Discord instead",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1851095567592771",
+      "is_external_url": true,
+      "author": "",
+      "contents": "All funny things must come to an end, and after years of being the source of many a military document leak, the official <a href=\"https://www.rockpapershotgun.com/games/war-thunder\">War Thunder</a> forums will soon be no more. In an <a href=\"https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315\">announcement</a> on the forum itself, community manager Stona_WT stated that \"now is the right time to move on\", clarifying that the forum will be switched to read-only on December 28th and deleted entirely on February 8th. Posts, comme...",
+      "feedlabel": "Rock, Paper, Shotgun",
+      "date": 1796744990,
+      "feedname": "Rock, Paper, Shotgun",
+      "feed_type": 0,
+      "appid": 236390
+    },
+    {
       "gid": "1851095567591643",
       "title": "Nuclear Escalation: Coastal Missile Systems",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591643",
@@ -143,19 +156,6 @@
       "date": 1796681231,
       "feedname": "PC Gamer",
       "feed_type": 0,
-      "appid": 236390
-    },
-    {
-      "gid": "1851095567587489",
-      "title": "Su-35S: The Threshold of Generations",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567587489",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Today we’re talking about the most advanced member of the Su-27 family, the Su-35S multirole fighter!Su-35S: A Jet Fighter for the USSR / RF at Rank IXAt a glance:Excellent performance characteristicsThrust-vectoring enginesAdvanced weaponry, including new R-74M2 missiles with matrix-type seekers and a radio datalinkOnboard defensive suiteIntroducing the Su-35S!The Su-35S is a single-seat, multi-r...",
-      "feedlabel": "Community Announcements",
-      "date": 1796652416,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
       "appid": 236390
     }
   ],
