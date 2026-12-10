@@ -81,6 +81,45 @@
   ],
   "war_thunder": [
     {
+      "gid": "1851729137114246",
+      "title": "Pre-order: VBCI/T40",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114246",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Today, pre-orders for a prototype of the VBCI Mark II IFV have started, equipped with a 40 mm cannon and fire and forget missiles!VBCI/T40Pre-order - VBCI/T40 PackTo get to the Gaijin Store through Steam, go to the in-game hangar > Shop > Online Store.This pack includes:VBCI/T40 (Rank VII, France)Premium account for 20 days2500 Golden EaglesPre-order bonus: unique title “Rebellious”Pre-order bonus...",
+      "feedlabel": "Community Announcements",
+      "date": 1796904238,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1851729137114087",
+      "title": "The AH-64DJP (AT) Returns for the Anniversary of the YAH-64’s Competition Win!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114087",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Following the cancellation of the Cheyenne project, the U.S. Army announced a competition to develop an Advanced Attack Helicopter. Two designs reached the final stage: the YAH-63 from Bell and the YAH-64 from Hughes. On December 10th 1976, the Hughes design was declared the winner, with a key factor being its superior survivability compared to its competitor. In total, more than 2,700 AH-64 units...",
+      "feedlabel": "Community Announcements",
+      "date": 1796900783,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1851729137113700",
+      "title": "The Hudson Mk.V is Discounted to Mark the Anniversary of its First Flight!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137113700",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "The American Lockheed Hudson made its maiden flight on December 10th 1938, and deliveries of production aircraft to Great Britain began as early as February 15th 1939. Several dozen Hudsons entered service with the Royal Air Force even before the start of the Second World War. In early October, a Hudson became the first aircraft operating from bases in the UK to score an aerial victory during the ...",
+      "feedlabel": "Community Announcements",
+      "date": 1796893999,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
       "gid": "1851729137110745",
       "title": "Submarines in War Thunder!",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110745",
@@ -120,45 +159,6 @@
       "date": 1796744990,
       "feedname": "Rock, Paper, Shotgun",
       "feed_type": 0,
-      "appid": 236390
-    },
-    {
-      "gid": "1851095567591643",
-      "title": "Nuclear Escalation: Coastal Missile Systems",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591643",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Today we’re welcoming a new participant to Nuclear Escalation battles: coastal anti-ship missile systems, supported by surface-to-air missile systems!In the Spectre 35 major update, we’re adding a new type of vehicle to Nuclear Escalation: AI-controlled coastal missile batteries. These batteries operate independently and shift positions, lying in wait for a target, unleashing a full salvo the mome...",
-      "feedlabel": "Community Announcements",
-      "date": 1796742371,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1851095567591059",
-      "title": "Gaijin закрывает форум War Thunder, прославившийся утечками секретной военной документации",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567591059",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Gaijin Entertainment объявила о закрытии официального форума War Thunder, который за годы существования неоднократно становился площадкой для публикации секретных военных документов. Форум работал более десяти лет, а случаи утечек за это время происходили несколько десятков раз. После его отключения обсуждения перенесут в Discord. Один из самых известных инцидентов произошёл в 2021 году. Тогда пол...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1796728656,
-      "feedname": "PlayGround.ru - официальная группа",
-      "feed_type": 0,
-      "appid": 236390
-    },
-    {
-      "gid": "1851095567590832",
-      "title": "Pre-order: MiG-29M2 and F-4F Phantom II KWS LV WTD61",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567590832",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Today we’re opening pre-orders for the export-version MiG-29M2 of the Egyptian Air Force and the F-4F Phantom II KWS LV of the Luftwaffe’s WTD 61 test unit!MiG-29M2Pre-order - MiG-29M2 PackTo get to the Gaijin Store through Steam, go to the in-game hangar > Shop > Online Store.This pack includes:MiG-29M2 (Rank VIII, USSR)Premium account for 30 days3000 Golden EaglesPre-order bonus: unique \"Retribu...",
-      "feedlabel": "Community Announcements",
-      "date": 1796727909,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
       "appid": 236390
     }
   ],
@@ -336,6 +336,19 @@
   ],
   "palworld": [
     {
+      "gid": "1851729137113380",
+      "title": "Palworld осталась без крупных игровых наград в 2026 году - Pocketpair надеется на поддержку фанатов в Steam Awards",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137113380",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Palworld завершает 2026 год без номинаций на главные игровые премии. После публикации списка претендентов на The Game Awards стало ясно, что проект Pocketpair не поборется за награды и на этой церемонии. Ранее игра также осталась за пределами номинаций Golden Joystick Awards. На ситуацию отреагировал Бакки, руководитель отдела коммуникаций и издательского направления студии, поблагодаривший сообще...",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1796887778,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 1623730
+    },
+    {
       "gid": "1851095567576920",
       "title": "Palworld Side by Side update launches December 15",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851095567576920",
@@ -399,23 +412,6 @@
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 1623730
-    },
-    {
-      "gid": "1849827110442979",
-      "title": "Please Nominate Palworld for the \"Just 5 More Minutes\" Award — Steam Awards 2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110442979",
-      "is_external_url": true,
-      "author": "pocketpair_dev",
-      "contents": "Hello, everyone!Nominations for the Steam Awards 2026 are now open!In 2026, Palworld finally reached its full release!Have you ever found yourself thinking something like this while playing Palworld?\"Just five more minutes of exploring.\"\"Just one more Pal to catch.\"\"Just a little more work on my base.\"And before you know it, hours have flown by...If you've ever had an experience like this in Palwo...",
-      "feedlabel": "Community Announcements",
-      "date": 1795456893,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 1623730,
-      "tags": [
-        "steam_award_nomination_request",
-        "mod_hide_library_overview"
-      ]
     }
   ]
 }
