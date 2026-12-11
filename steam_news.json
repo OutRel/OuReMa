@@ -81,6 +81,48 @@
   ],
   "war_thunder": [
     {
+      "gid": "1851729137116564",
+      "title": "War Thunder готовит Spectre 35 с истребителями F-35 и J-35 - обновление впервые добавит в игру стелс-технологии",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137116564",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Gaijin Entertainment представила крупное обновление Spectre 35 для военного экшена War Thunder. Главными новинками станут американский F-35A Lightning II и китайский J-35 — первые в игре истребители пятого поколения. Разработчики также готовят новую механику малозаметности, которая повлияет на обнаружение самолётов противниками. Одна из ключевых особенностей обновления — возможность выбирать между...",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1796943293,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 236390
+    },
+    {
+      "gid": "1851729137115143",
+      "title": "Update 2.61.0.69 and a Server Update",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115143",
+      "is_external_url": true,
+      "author": "magazine2",
+      "contents": "Locations and MissionsA bug that caused the yellow circle markings near the arresting cables on the airfields to disappear has been fixed. OtherA bug that sometimes caused an input from mouse and keyboard to lag has been fixed. (Report).Patch notes reflect only key changes, meaning they may not include a complete list of all improvements made. Additionally, War Thunder is constantly being updated ...",
+      "feedlabel": "Community Announcements",
+      "date": 1796918387,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390,
+      "tags": [
+        "patchnotes"
+      ]
+    },
+    {
+      "gid": "1851729137114877",
+      "title": "New Locations and the Exhibition Center in the Spectre 35 Update!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114877",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Today we’re taking a look at Christmas Cologne for Ground Battles, an Exhibition Center, a winter-themed test drive, and Northern Islands for Nuclear Escalation!Christmas CologneMeet the new Christmas Cologne location for Ground Battles! Much like the Advance to the Rhine map already familiar to ground force players, the new map draws inspiration from the cityscape of Cologne, one of Germany’s mos...",
+      "feedlabel": "Community Announcements",
+      "date": 1796914833,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
       "gid": "1851729137114246",
       "title": "Pre-order: VBCI/T40",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114246",
@@ -91,7 +133,13 @@
       "date": 1796904238,
       "feedname": "steam_community_announcements",
       "feed_type": 1,
-      "appid": 236390
+      "appid": 236390,
+      "tags": [
+        "mod_reviewed",
+        "ModAct_773020726_1796906090_0",
+        "ModAct_1827889981_1796908888_4",
+        "mod_require_rereview"
+      ]
     },
     {
       "gid": "1851729137114087",
@@ -118,51 +166,54 @@
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 236390
-    },
-    {
-      "gid": "1851729137110745",
-      "title": "Submarines in War Thunder!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110745",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "In the Spectre 35 update, a new type of vehicle is coming to the game: Submarines!Submarines are not just another line of vessels. They bring a different rhythm, different tactics, and an entirely different combat experience. While on the surface, naval batteries unleash their salvos, battleships burn amidst thick, acrid smoke, and anti-aircraft guns rattle rhythmically, deep in the ocean’s twilig...",
-      "feedlabel": "Community Announcements",
-      "date": 1796828707,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1851729137110157",
-      "title": "Update 2.61.0.67",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110157",
-      "is_external_url": true,
-      "author": "magazine2",
-      "contents": "Economy and ResearchThe P1Y1 mod. 11 has been grouped with the Firefly F.Mk.I.ControlsActions bound to long, double and single presses of the same key are now prioritized the following way:If the button is held until the action bound to holding the button is activated, then the action bound to a short press is no longer triggered.If after a double press the button is not released, it is no longer ...",
-      "feedlabel": "Community Announcements",
-      "date": 1796819020,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390,
-      "tags": [
-        "patchnotes"
-      ]
-    },
-    {
-      "gid": "1851095567592771",
-      "title": "The War Thunder forums are soon to close, which I'm sure will definitely stop classified military documents being posted on the new Discord instead",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1851095567592771",
-      "is_external_url": true,
-      "author": "",
-      "contents": "All funny things must come to an end, and after years of being the source of many a military document leak, the official <a href=\"https://www.rockpapershotgun.com/games/war-thunder\">War Thunder</a> forums will soon be no more. In an <a href=\"https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315\">announcement</a> on the forum itself, community manager Stona_WT stated that \"now is the right time to move on\", clarifying that the forum will be switched to read-only on December 28th and deleted entirely on February 8th. Posts, comme...",
-      "feedlabel": "Rock, Paper, Shotgun",
-      "date": 1796744990,
-      "feedname": "Rock, Paper, Shotgun",
-      "feed_type": 0,
-      "appid": 236390
     }
   ],
   "dead_by_daylight": [
+    {
+      "gid": "1851729137115969",
+      "title": "В Dead by Daylight вышла коллекция по «Скуби-Ду»",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137115969",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Для асимметричного хоррора Dead by Daylight вышла коллекция по мотивам «Скуби-Ду». Она переносит команду Mystery Inc. в Туман. В коллекцию вошли очень редкие костюмы для Феликса Рихтера, Кейт Денсон, Микаэлы Рид, Ренато Лиры и Дуайта Фэйрфилда. ",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1796928660,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 381210
+    },
+    {
+      "gid": "1851729137115801",
+      "title": "В Dead by Daylight появилась коллекция скинов по мотивам Scooby-Doo",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137115801",
+      "is_external_url": true,
+      "author": "",
+      "contents": "В Dead by Daylight вышла коллекция скинов выживших Dead by Daylight x Scooby-Doo. Она позволяет собрать всю банду из мультсериала и стоит 1080 аурических клеток. Анонс состоялся в июне на трансляции к 10-летию игры, а теперь контент доступен в игре. В коллекцию вошли пять костюмов: Дуайт Фэрфилд — домашняя одежда Скуби; Ренато Лира — наряд Шэгги; Кейт Денсон — двухчастный комплект Дафны; Микаэла Р...",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1796926707,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 381210
+    },
+    {
+      "gid": "1851729137115177",
+      "title": "Live Balance Update | December 10, 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115177",
+      "is_external_url": true,
+      "author": "Goblin_BHVR",
+      "contents": "It’s time once again to activate the Backend Tunables system, albeit with a slightly new name for the updates themselves; say hello to Live Balance Updates! This time, we're tackling a few different areas that have been on our radar. From a previously teased nerf to The Judgment, to some buffs to Killers with high pick rates who are underperforming, to a suite of adjustments for The Skull Merchant...",
+      "feedlabel": "Community Announcements",
+      "date": 1796918619,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 381210,
+      "tags": [
+        "patchnotes",
+        "mod_reviewed",
+        "ModAct_1827889981_1796921127_0",
+        "mod_require_rereview"
+      ]
+    },
     {
       "gid": "1851095567591880",
       "title": "10.3.2 | Bugfix Patch",
@@ -198,45 +249,6 @@
       "contents": "ContentNew Survivor Perks:Best Gift Ever:At the start of the trial, you earn 4/5/6 Tokens.The first time you drop an Item of each type, spend 1 Token, then the dropped item is consumed. Then, based on the item type:Flashlight - Whenever you pallet-stun the Killer, they are also blinded for 2s. (was \"whenever you stun the Killer\")Fog Vial - Whenever you fast-vault, for 5s, your scratch marks disapp...",
       "feedlabel": "Community Announcements",
       "date": 1796141010,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 381210
-    },
-    {
-      "gid": "1850460853003699",
-      "title": "Steam Global Top Sellers for week of 24 Nov — 1 December 2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1850460853003699",
-      "is_external_url": true,
-      "author": "SteamDB",
-      "contents": "<a href=\"https://steamdb.info/topsellers/2026W49/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\"> </a> * <a href=\"https://steamdb.info/app/1091500/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Cyberpunk 2077</a>; * <a href=\"https://steamdb.info/app/1174180/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Red Dead Redemption 2</a>; * <a href=\"https://steamdb.info/app/2272360/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Warhammer 40,000: Dawn of War IV</a>; * <a href=\"https://steamdb.info/app/4080220/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">EA SPORTS FC™ 27</a>; * <a href=\"https://steamdb.info/app/3240220/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Grand Theft Auto V Enhanced</a>; * <a href=\"https://steamdb.info/app/4435490/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Call of Duty®: Modern Warfare® 4</a>; * <a href=\"https://steamdb.info/app/381210/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Dead by Daylight</a>; * <a href=\"https://steamdb.info/app/1086940/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Baldur's Gate 3</a>; * <a href=\"https://steamdb.info/app/1675200/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Steam Deck</a>; * <a href=\"https://steamdb.info/app/3768760/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">007 First Light</a>; <i>* excluding free to play games</i> <a href=\"https://steamdb.info/topsellers/2026W49/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">View top 100 on SteamDB</a>",
-      "feedlabel": "SteamDB",
-      "date": 1796115600,
-      "feedname": "SteamDB",
-      "feed_type": 0,
-      "appid": 381210
-    },
-    {
-      "gid": "1850460852984659",
-      "title": "Фанаты Dead by Daylight раскритиковали редизайн Фэн Мин из-за того, что героиню сделали слишком красивой",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852984659",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Обновленный образ популярной выжившей Фэн Мин, представленный студией Behaviour Interactive на выставке WePlay в Китае, вызвал волну возмущения в сообществе асимметричного хоррора Dead by Daylight. Вместо ожидаемого графического улучшения текстур разработчики провели полноценный редизайн персонажа, который многие поклонники сочли неудачным. Главной причиной критики стала радикальная смена черт лиц...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1795684145,
-      "feedname": "PlayGround.ru - официальная группа",
-      "feed_type": 0,
-      "appid": 381210
-    },
-    {
-      "gid": "1849827110447868",
-      "title": "The Terrifier Chapter is now available on Steam!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110447868",
-      "is_external_url": true,
-      "author": "linda_bhvr",
-      "contents": "Dead by Daylight: Terrifier brings horror icons The Terrifier and Sienna Shaw into The Fog alongside a new original Map, Hartshorne Mall. Purchasing this add-on unlocks the Art Crispies Cereal charm and the Clown Cafe Banner. Dead by Daylight: Terrifier brings horror icons The Terrifier and Sienna Shaw into The Fog alongside a new original Map, Hartshorne Mall.The Terrifier Chapter includes:New Ki...",
-      "feedlabel": "Community Announcements",
-      "date": 1795555220,
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 381210
@@ -336,6 +348,32 @@
   ],
   "palworld": [
     {
+      "gid": "1851729137116000",
+      "title": "Palworld стала временно бесплатной в Steam до 15 декабря в честь выхода обновления v1.1",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137116000",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Разработчики Palworld объявили о временной бесплатной игре в Steam. Попробовать проект можно с сегодняшнего дня до 15 декабря. Акция приурочена к скорому выходу обновления v1.1 Side by Side, которое станет доступно 15 декабря. Также в честь грядущего апдейта в Steam действует скидка 30 % на игру. Разработчики предлагают воспользоваться бесплатным периодом тем, кто ещё не определился с покупкой, хо...",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1796930930,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 1623730
+    },
+    {
+      "gid": "1851729137115638",
+      "title": "Play Palworld for Free This Weekend on Steam!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115638",
+      "is_external_url": true,
+      "author": "pocketpair_admin",
+      "contents": "Hey, Pal Tamers!The Steam Free Weekend is here! You can play the full game for free until December 14 at 10 AM PST.If you've been wanting to try Palworld, now's your chance! And for those already playing, why not invite a few friends who haven't tried the game yet?Free Weekend Period:December 10 at 10 AM PST – December 14 at 10 AM PSTPlayers will need to purchase the game to continue playing after...",
+      "feedlabel": "Community Announcements",
+      "date": 1796925677,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 1623730
+    },
+    {
       "gid": "1851729137113380",
       "title": "Palworld осталась без крупных игровых наград в 2026 году - Pocketpair надеется на поддержку фанатов в Steam Awards",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137113380",
@@ -383,32 +421,6 @@
       "contents": "Pal Tamers!Palworld's upcoming v1.1 update, Side by Side, is coming on December 15!Among the new additions coming with this update, you'll finally be able to recruit the tower bosses as allies!We've released a new update announcement trailer featuring Zoe and some other familiar faces. Check it out below!▼Palworld: Side by Side - Update Announcement Trailer■ Update Celebration Sale – 30% OFF!To ce...",
       "feedlabel": "Community Announcements",
       "date": 1796346027,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 1623730
-    },
-    {
-      "gid": "1850460853004649",
-      "title": "Palworld покорила новую вершину в Steam: 99% положительных оценок в 14 тысячах свежих обзоров",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460853004649",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Выживач с коллекционированием существ Palworld от студии Pocketpair продолжает уверенно удерживать любовь игроков спустя несколько месяцев после полноценного релиза. На странице проекта в Steam показатель недавних пользовательских обзоров добрался до редчайшей отметки в 99% положительных оценок. Впечатляющий результат сформировался на основе более чем 14 тысяч свежих рецензий и закрепил за игрой с...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1796149174,
-      "feedname": "PlayGround.ru - официальная группа",
-      "feed_type": 0,
-      "appid": 1623730
-    },
-    {
-      "gid": "1850460852986596",
-      "title": "Palworld × Dune: Awakening Steam Bundle Is Out Now!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852986596",
-      "is_external_url": true,
-      "author": "pocketpair_admin",
-      "contents": "The Palworld × Dune: Awakening Steam Bundle is now available! Explore a world filled with mysterious Pals in Palworld, or fight to survive on the harsh desert planet of Arrakis in Dune: Awakening. With Palworld's v1.1 Side by Side update coming this winter and Dune: Awakening's free Blood and Ice expansion arriving December 1, there's plenty more to look forward to in both games! You can now pick ...",
-      "feedlabel": "Community Announcements",
-      "date": 1795716037,
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 1623730
