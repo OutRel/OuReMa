@@ -81,6 +81,32 @@
   ],
   "war_thunder": [
     {
+      "gid": "1851729137122185",
+      "title": "Screenshot Competition – Streets of History!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137122185",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "{STEAM_CLAN_IMAGE}/4649813/d66fbf64694823ff8108572f51a5f97fb097c0db.png Welcome to the 254th War Thunder Steam Screenshot Competition! Thanks for submitting all of your amazing screenshots last week! This week we’re returning to the settlements and important structures on the battlefield! Grab your favorite vehicle and capture it in action within city streets, or showcase any other architecture wi...",
+      "feedlabel": "Community Announcements",
+      "date": 1797048908,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1851729137118861",
+      "title": "Work-In-Progress: Infantry Confrontation",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118861",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Soldiers! We’re actively working on another infantry game mode called Confrontation, and we will be ready to present it to you fully and in much greater detail very soon, closer to the start of the fourth stage of the closed beta test. Today however, we’d like to pull back the curtain a little and share the general features of the mode.Infantry Confrontation is a mode featuring long battles on a l...",
+      "feedlabel": "Community Announcements",
+      "date": 1796986411,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
       "gid": "1851729137116564",
       "title": "War Thunder готовит Spectre 35 с истребителями F-35 и J-35 - обновление впервые добавит в игру стелс-технологии",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137116564",
@@ -140,32 +166,6 @@
         "ModAct_1827889981_1796908888_4",
         "mod_require_rereview"
       ]
-    },
-    {
-      "gid": "1851729137114087",
-      "title": "The AH-64DJP (AT) Returns for the Anniversary of the YAH-64’s Competition Win!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114087",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Following the cancellation of the Cheyenne project, the U.S. Army announced a competition to develop an Advanced Attack Helicopter. Two designs reached the final stage: the YAH-63 from Bell and the YAH-64 from Hughes. On December 10th 1976, the Hughes design was declared the winner, with a key factor being its superior survivability compared to its competitor. In total, more than 2,700 AH-64 units...",
-      "feedlabel": "Community Announcements",
-      "date": 1796900783,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1851729137113700",
-      "title": "The Hudson Mk.V is Discounted to Mark the Anniversary of its First Flight!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137113700",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "The American Lockheed Hudson made its maiden flight on December 10th 1938, and deliveries of production aircraft to Great Britain began as early as February 15th 1939. Several dozen Hudsons entered service with the Royal Air Force even before the start of the Second World War. In early October, a Hudson became the first aircraft operating from bases in the UK to score an aerial victory during the ...",
-      "feedlabel": "Community Announcements",
-      "date": 1796893999,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
     }
   ],
   "dead_by_daylight": [
