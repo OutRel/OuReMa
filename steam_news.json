@@ -81,6 +81,19 @@
   ],
   "war_thunder": [
     {
+      "gid": "1851729137122345",
+      "title": "MMPM: Missile Payload",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137122345",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Today we’re taking a look at Japan’s new top-tier ATGM carrier, the MMPM, which features good missiles effective against armored vehicles and helicopters.Introducing the MMPM!In the back of this army jeep are 6 ready-to-fire fire-and-forget anti-tank missiles, each equipped with a tandem warhead. Let’s take a closer look!MMPM: An ATGM Carrier for Japan at Rank VIIAt a glance:6 MPM-MR missiles for ...",
+      "feedlabel": "Community Announcements",
+      "date": 1797055218,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
       "gid": "1851729137122185",
       "title": "Screenshot Competition – Streets of History!",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137122185",
@@ -147,25 +160,6 @@
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 236390
-    },
-    {
-      "gid": "1851729137114246",
-      "title": "Pre-order: VBCI/T40",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114246",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Today, pre-orders for a prototype of the VBCI Mark II IFV have started, equipped with a 40 mm cannon and fire and forget missiles!VBCI/T40Pre-order - VBCI/T40 PackTo get to the Gaijin Store through Steam, go to the in-game hangar > Shop > Online Store.This pack includes:VBCI/T40 (Rank VII, France)Premium account for 20 days2500 Golden EaglesPre-order bonus: unique title “Rebellious”Pre-order bonus...",
-      "feedlabel": "Community Announcements",
-      "date": 1796904238,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390,
-      "tags": [
-        "mod_reviewed",
-        "ModAct_773020726_1796906090_0",
-        "ModAct_1827889981_1796908888_4",
-        "mod_require_rereview"
-      ]
     }
   ],
   "dead_by_daylight": [
@@ -348,6 +342,19 @@
   ],
   "palworld": [
     {
+      "gid": "1851729137123556",
+      "title": "Palworld получила новый трейлер обновления Side by Side - теперь боссы башен смогут стать вашими союзниками",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137123556",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Pocketpair представила новый трейлер крупного обновления 1.1 для Palworld под названием Side by Side. Главной особенностью показанного ролика стала возможность вербовать боссов башен, которые раньше выступали исключительно в роли противников. Теперь знакомые по сражениям персонажи смогут присоединиться к отряду и сопровождать игроков в приключениях. Обновление выйдет 15 декабря и станет одним из з...",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1797090752,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 1623730
+    },
+    {
       "gid": "1851729137116000",
       "title": "Palworld стала временно бесплатной в Steam до 15 декабря в честь выхода обновления v1.1",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137116000",
@@ -410,19 +417,6 @@
       "date": 1796366405,
       "feedname": "PlayGround.ru - официальная группа",
       "feed_type": 0,
-      "appid": 1623730
-    },
-    {
-      "gid": "1851095567575831",
-      "title": "Palworld: Side by Side Arrives December 15!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575831",
-      "is_external_url": true,
-      "author": "pocketpair_admin",
-      "contents": "Pal Tamers!Palworld's upcoming v1.1 update, Side by Side, is coming on December 15!Among the new additions coming with this update, you'll finally be able to recruit the tower bosses as allies!We've released a new update announcement trailer featuring Zoe and some other familiar faces. Check it out below!▼Palworld: Side by Side - Update Announcement Trailer■ Update Celebration Sale – 30% OFF!To ce...",
-      "feedlabel": "Community Announcements",
-      "date": 1796346027,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
       "appid": 1623730
     }
   ]
