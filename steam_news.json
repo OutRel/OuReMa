@@ -81,6 +81,63 @@
   ],
   "war_thunder": [
     {
+      "gid": "1851729137129583",
+      "title": "Aircraft & Helicopter Camera & Interface Improvements in the Spectre 35 Update!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129583",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Cyclic switching between aircraft and helicopter cameras can now be customized, and their interfaces have received a number of refinements. Let’s take a closer look at the changes! Camera SwitchingPreviously, cycling through the cameras would take you through all available views on an aircraft or helicopter. However, on some vehicles and in certain modes, some camera views are either never needed ...",
+      "feedlabel": "Community Announcements",
+      "date": 1797260478,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1851729137129300",
+      "title": "J-35: Blue Shark",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129300",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "The J-35 is China’s fifth-generation fighter jet and one of the featured aircraft of the Spectre 35 update!J-35: A Jet Fighter for China at Rank IXAt a glance:Stealth technologyAdvanced MAWSNew PL-10 missilesA solid arsenal of precision air-to-surface weapons, including anti-radiation and anti-ship missilesNo built-in gun/fixed-forward armamentIntroducing the J-35!The Chinese J-35 is set to join t...",
+      "feedlabel": "Community Announcements",
+      "date": 1797256550,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1851729137128836",
+      "title": "The JH-7A Prototype Discounted for the Anniversary of the JH-7’s First Flight!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137128836",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "The JH-7 strike aircraft made its maiden flight on December 14th 1988. It did not enter mass production, where fewer than 20 units were built in total, but work soon began on upgrading the aircraft to expand its strike capabilities. The improved version, designated the JH-7A, remains in service with the Chinese Air Force to this day. The JH-7A Prototype is available to purchase with a 30% discount...",
+      "feedlabel": "Community Announcements",
+      "date": 1797246545,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390,
+      "tags": [
+        "mod_reviewed",
+        "ModAct_768955665_1797247523_0",
+        "mod_require_rereview"
+      ]
+    },
+    {
+      "gid": "1851729137128708",
+      "title": "Monthly Decals for December!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137128708",
+      "is_external_url": true,
+      "author": "magazine2",
+      "contents": "Hello all! We’re back with the last selection of decals for 2026. We did have a look around for Christmas-y emblems, there were several for some nations but others had almost no documented examples, but we thought we had to include one at least! With submarines joining us very shortly we thought it time to include our first sub decal well, lots more to come there! We’re also happy to include the 1...",
+      "feedlabel": "Community Announcements",
+      "date": 1797243828,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
       "gid": "1851729137122345",
       "title": "MMPM: Missile Payload",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137122345",
@@ -102,61 +159,6 @@
       "contents": "{STEAM_CLAN_IMAGE}/4649813/d66fbf64694823ff8108572f51a5f97fb097c0db.png Welcome to the 254th War Thunder Steam Screenshot Competition! Thanks for submitting all of your amazing screenshots last week! This week we’re returning to the settlements and important structures on the battlefield! Grab your favorite vehicle and capture it in action within city streets, or showcase any other architecture wi...",
       "feedlabel": "Community Announcements",
       "date": 1797048908,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1851729137118861",
-      "title": "Work-In-Progress: Infantry Confrontation",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118861",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Soldiers! We’re actively working on another infantry game mode called Confrontation, and we will be ready to present it to you fully and in much greater detail very soon, closer to the start of the fourth stage of the closed beta test. Today however, we’d like to pull back the curtain a little and share the general features of the mode.Infantry Confrontation is a mode featuring long battles on a l...",
-      "feedlabel": "Community Announcements",
-      "date": 1796986411,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1851729137116564",
-      "title": "War Thunder готовит Spectre 35 с истребителями F-35 и J-35 - обновление впервые добавит в игру стелс-технологии",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137116564",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Gaijin Entertainment представила крупное обновление Spectre 35 для военного экшена War Thunder. Главными новинками станут американский F-35A Lightning II и китайский J-35 — первые в игре истребители пятого поколения. Разработчики также готовят новую механику малозаметности, которая повлияет на обнаружение самолётов противниками. Одна из ключевых особенностей обновления — возможность выбирать между...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1796943293,
-      "feedname": "PlayGround.ru - официальная группа",
-      "feed_type": 0,
-      "appid": 236390
-    },
-    {
-      "gid": "1851729137115143",
-      "title": "Update 2.61.0.69 and a Server Update",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115143",
-      "is_external_url": true,
-      "author": "magazine2",
-      "contents": "Locations and MissionsA bug that caused the yellow circle markings near the arresting cables on the airfields to disappear has been fixed. OtherA bug that sometimes caused an input from mouse and keyboard to lag has been fixed. (Report).Patch notes reflect only key changes, meaning they may not include a complete list of all improvements made. Additionally, War Thunder is constantly being updated ...",
-      "feedlabel": "Community Announcements",
-      "date": 1796918387,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390,
-      "tags": [
-        "patchnotes"
-      ]
-    },
-    {
-      "gid": "1851729137114877",
-      "title": "New Locations and the Exhibition Center in the Spectre 35 Update!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114877",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Today we’re taking a look at Christmas Cologne for Ground Battles, an Exhibition Center, a winter-themed test drive, and Northern Islands for Nuclear Escalation!Christmas CologneMeet the new Christmas Cologne location for Ground Battles! Much like the Advance to the Rhine map already familiar to ground force players, the new map draws inspiration from the cityscape of Cologne, one of Germany’s mos...",
-      "feedlabel": "Community Announcements",
-      "date": 1796914833,
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 236390
@@ -342,6 +344,45 @@
   ],
   "palworld": [
     {
+      "gid": "1851729137132439",
+      "title": "Palworld: Side by Side free expansion is out now",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851729137132439",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Palworld: Side by Side (version 1.1) is now available for the open-world survival crafting and monster-collecting game. Read the full article here: https://www.gamingonlinux.com/2026/12/palworld-side-by-side-free-expansion-is-out-now/ ",
+      "feedlabel": "GamingOnLinux",
+      "date": 1797323835,
+      "feedname": "GamingOnLinux",
+      "feed_type": 0,
+      "appid": 1623730
+    },
+    {
+      "gid": "1851729137132354",
+      "title": "Palworld получила первое крупное обновление после релиза - теперь можно приручить боссов башен и многое другое",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137132354",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Pocketpair выпустила обновление v1.1 SIDE BY SIDE для Palworld — первое крупное обновление с момента полноценного релиза игры. Разработчики решили не повышать максимальный уровень персонажей, а сосредоточились на новом контенте и улучшении уже существующих механик. Главная особенность патча — возможность сделать компаньонами всех боссов башен, которые прежде выступали противниками. После победы на...",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1797322613,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 1623730
+    },
+    {
+      "gid": "1851729137131696",
+      "title": "Palworld: Side by Side Is Out Now",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137131696",
+      "is_external_url": true,
+      "author": "pocketpair_admin",
+      "contents": "Pal Tamers! Today, we are excited to release Palworld v1.1: SIDE BY SIDE, our first major update since the full release of Palworld! We are not raising the level cap in this update. Instead, we’ve focused on adding things you’ve been asking us for and improving some of the things you do every day in Palworld. We wanted these changes to make Palworld better to play now and give us a stronger founda...",
+      "feedlabel": "Community Announcements",
+      "date": 1797303864,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 1623730
+    },
+    {
       "gid": "1851729137123556",
       "title": "Palworld получила новый трейлер обновления Side by Side - теперь боссы башен смогут стать вашими союзниками",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137123556",
@@ -378,45 +419,6 @@
       "date": 1796925677,
       "feedname": "steam_community_announcements",
       "feed_type": 1,
-      "appid": 1623730
-    },
-    {
-      "gid": "1851729137113380",
-      "title": "Palworld осталась без крупных игровых наград в 2026 году - Pocketpair надеется на поддержку фанатов в Steam Awards",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137113380",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Palworld завершает 2026 год без номинаций на главные игровые премии. После публикации списка претендентов на The Game Awards стало ясно, что проект Pocketpair не поборется за награды и на этой церемонии. Ранее игра также осталась за пределами номинаций Golden Joystick Awards. На ситуацию отреагировал Бакки, руководитель отдела коммуникаций и издательского направления студии, поблагодаривший сообще...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1796887778,
-      "feedname": "PlayGround.ru - официальная группа",
-      "feed_type": 0,
-      "appid": 1623730
-    },
-    {
-      "gid": "1851095567576920",
-      "title": "Palworld Side by Side update launches December 15",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851095567576920",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Palworld: Side by Side, the version 1.1 update for the open-world survival crafting and monster-collecting game Palworld, will launch on December 15, 2026. Read the full article here: https://www.gamingonlinux.com/2026/12/palworld-side-by-side-update-launches-december-15/ ",
-      "feedlabel": "GamingOnLinux",
-      "date": 1796372348,
-      "feedname": "GamingOnLinux",
-      "feed_type": 0,
-      "appid": 1623730
-    },
-    {
-      "gid": "1851095567576633",
-      "title": "Palworld получит обновление Side by Side 15 декабря - игроки смогут завербовать боссов башен",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567576633",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Pocketpair объявила дату выхода крупного обновления 1.1 для Palworld. Апдейт под названием Side by Side станет доступен 15 декабря и добавит в игру несколько нововведений. Одно из самых заметных изменений уже показали в новом трейлере: теперь игроки смогут вербовать боссов башен в качестве союзников. Речь идёт о знакомых персонажах, с которыми раньше приходилось сталкиваться в качестве противников...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1796366405,
-      "feedname": "PlayGround.ru - официальная группа",
-      "feed_type": 0,
       "appid": 1623730
     }
   ]
