@@ -81,6 +81,63 @@
   ],
   "war_thunder": [
     {
+      "gid": "1851729137134794",
+      "title": "Planned Technical Works on 16.12.2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134794",
+      "is_external_url": true,
+      "author": "magazine2",
+      "contents": "Hey everyone, on December 16th from 08:00 GMT, the War Thunder game servers may be unavailable due to the release of the Spectre 35 major update!Be sure to catch up on what content is coming in this update by looking at our dev blogs while you wait for your game to download. The major update announcement and full major changelog will be published when the update is released and ready to play.Thank...",
+      "feedlabel": "Community Announcements",
+      "date": 1797359036,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1851729137134235",
+      "title": "Fair Play: December 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134235",
+      "is_external_url": true,
+      "author": "magazine2",
+      "contents": "Your reports and our anti-cheat systems continue to help us in the fight against cheaters. As is tradition, we’re sharing information about the bans issued since last Fair Play. If you want to help rid War Thunder of cheaters and unsportsmanlike players, you can learn how to submit a report and how our anti-cheat system works on our wiki.Banned accountsSince our last fair play update, we have bann...",
+      "feedlabel": "Community Announcements",
+      "date": 1797352288,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1851729137133672",
+      "title": "A New Category of Decals: Damage Decals!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133672",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Your tank can now look as if it’s been through a real meat grinder, and come out even tougher! Meet a new type of decal called Damage Decals, these add 3D shell impact damage to your tank armor, like dents, chips and even lodged shells!You can find these new additions in the “Damage Decals” section under the “Decals” category in the customization menu. Since these decals are 3D, you can rotate and...",
+      "feedlabel": "Community Announcements",
+      "date": 1797344480,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1851729137133104",
+      "title": "The Vickers GBT 155 is Available at a Discount for Golden Eagles!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133104",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "In 1982, Vickers introduced the GBT 155, a 155 mm howitzer system designed to be mounted on the chassis of various British tanks. While this SPG failed to attract interest from potential buyers, its subsequent development served as the basis for the AS90, which entered service with the British Army in 1992. On December 15th 1998, the UK Ministry of Defence commissioned further enhancements to the ...",
+      "feedlabel": "Community Announcements",
+      "date": 1797333349,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390,
+      "tags": [
+        "mod_reviewed",
+        "ModAct_1425146861_1797333977_0",
+        "mod_require_rereview"
+      ]
+    },
+    {
       "gid": "1851729137129583",
       "title": "Aircraft & Helicopter Camera & Interface Improvements in the Spectre 35 Update!",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129583",
@@ -105,66 +162,22 @@
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 236390
-    },
-    {
-      "gid": "1851729137128836",
-      "title": "The JH-7A Prototype Discounted for the Anniversary of the JH-7’s First Flight!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137128836",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "The JH-7 strike aircraft made its maiden flight on December 14th 1988. It did not enter mass production, where fewer than 20 units were built in total, but work soon began on upgrading the aircraft to expand its strike capabilities. The improved version, designated the JH-7A, remains in service with the Chinese Air Force to this day. The JH-7A Prototype is available to purchase with a 30% discount...",
-      "feedlabel": "Community Announcements",
-      "date": 1797246545,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390,
-      "tags": [
-        "mod_reviewed",
-        "ModAct_768955665_1797247523_0",
-        "mod_require_rereview"
-      ]
-    },
-    {
-      "gid": "1851729137128708",
-      "title": "Monthly Decals for December!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137128708",
-      "is_external_url": true,
-      "author": "magazine2",
-      "contents": "Hello all! We’re back with the last selection of decals for 2026. We did have a look around for Christmas-y emblems, there were several for some nations but others had almost no documented examples, but we thought we had to include one at least! With submarines joining us very shortly we thought it time to include our first sub decal well, lots more to come there! We’re also happy to include the 1...",
-      "feedlabel": "Community Announcements",
-      "date": 1797243828,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1851729137122345",
-      "title": "MMPM: Missile Payload",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137122345",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Today we’re taking a look at Japan’s new top-tier ATGM carrier, the MMPM, which features good missiles effective against armored vehicles and helicopters.Introducing the MMPM!In the back of this army jeep are 6 ready-to-fire fire-and-forget anti-tank missiles, each equipped with a tandem warhead. Let’s take a closer look!MMPM: An ATGM Carrier for Japan at Rank VIIAt a glance:6 MPM-MR missiles for ...",
-      "feedlabel": "Community Announcements",
-      "date": 1797055218,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1851729137122185",
-      "title": "Screenshot Competition – Streets of History!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137122185",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "{STEAM_CLAN_IMAGE}/4649813/d66fbf64694823ff8108572f51a5f97fb097c0db.png Welcome to the 254th War Thunder Steam Screenshot Competition! Thanks for submitting all of your amazing screenshots last week! This week we’re returning to the settlements and important structures on the battlefield! Grab your favorite vehicle and capture it in action within city streets, or showcase any other architecture wi...",
-      "feedlabel": "Community Announcements",
-      "date": 1797048908,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
     }
   ],
   "dead_by_daylight": [
+    {
+      "gid": "1851729137133696",
+      "title": "Steam Global Top Sellers for week of 8 Dec — 15 December 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1851729137133696",
+      "is_external_url": true,
+      "author": "SteamDB",
+      "contents": "<a href=\"https://steamdb.info/topsellers/2026W51/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\"> </a> * <a href=\"https://steamdb.info/app/4150720/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Drunken Goddess Reflux</a>; * <a href=\"https://steamdb.info/app/2272360/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Warhammer 40,000: Dawn of War IV</a>; * <a href=\"https://steamdb.info/app/1675200/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Steam Deck</a>; * <a href=\"https://steamdb.info/app/381210/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Dead by Daylight</a>; * <a href=\"https://steamdb.info/app/3240220/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Grand Theft Auto V Enhanced</a>; * <a href=\"https://steamdb.info/app/4080220/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">EA SPORTS FC™ 27</a>; * <a href=\"https://steamdb.info/app/108600/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Project Zomboid</a>; * <a href=\"https://steamdb.info/app/5275590/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Dirt Town</a>; * <a href=\"https://steamdb.info/app/2399830/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">ARK: Survival Ascended</a>; * <a href=\"https://steamdb.info/app/1361210/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Warhammer 40,000: Darktide</a>; <i>* excluding free to play games</i> <a href=\"https://steamdb.info/topsellers/2026W51/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">View top 100 on SteamDB</a>",
+      "feedlabel": "SteamDB",
+      "date": 1797325200,
+      "feedname": "SteamDB",
+      "feed_type": 0,
+      "appid": 108600
+    },
     {
       "gid": "1851729137115969",
       "title": "В Dead by Daylight вышла коллекция по «Скуби-Ду»",
@@ -234,19 +247,6 @@
       "date": 1796287295,
       "feedname": "PlayGround.ru - официальная группа",
       "feed_type": 0,
-      "appid": 381210
-    },
-    {
-      "gid": "1850460853004040",
-      "title": "10.3.1 | Bugfix Patch",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004040",
-      "is_external_url": true,
-      "author": "Goblin_BHVR",
-      "contents": "ContentNew Survivor Perks:Best Gift Ever:At the start of the trial, you earn 4/5/6 Tokens.The first time you drop an Item of each type, spend 1 Token, then the dropped item is consumed. Then, based on the item type:Flashlight - Whenever you pallet-stun the Killer, they are also blinded for 2s. (was \"whenever you stun the Killer\")Fog Vial - Whenever you fast-vault, for 5s, your scratch marks disapp...",
-      "feedlabel": "Community Announcements",
-      "date": 1796141010,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
       "appid": 381210
     }
   ],
@@ -344,6 +344,19 @@
   ],
   "palworld": [
     {
+      "gid": "1851729137133102",
+      "title": "Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1851729137133102",
+      "is_external_url": true,
+      "author": "Rick Lane",
+      "contents": "<a href=\"https://www.pcgamer.com/palworld/\">Palworld</a>'s first major update since 1.0 has arrived. Developer Pocketpair warned in August that it wouldn't spend a year making a 'massive update' following the creature collect-a-thon's departure from Early Access, and true to that, <a href=\"https://store.steampowered.com/news/app/1623730/view/674013973523203753?l=english\" target=\"_blank\">patch 1.1</a> isn't as beefy as the game's final alpha update. That said, I think Pocketpair might have undersold the update slightly, as there are some notable changes h...",
+      "feedlabel": "PC Gamer",
+      "date": 1797333041,
+      "feedname": "PC Gamer",
+      "feed_type": 0,
+      "appid": 1623730
+    },
+    {
       "gid": "1851729137132439",
       "title": "Palworld: Side by Side free expansion is out now",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851729137132439",
@@ -406,19 +419,6 @@
       "date": 1796930930,
       "feedname": "PlayGround.ru - официальная группа",
       "feed_type": 0,
-      "appid": 1623730
-    },
-    {
-      "gid": "1851729137115638",
-      "title": "Play Palworld for Free This Weekend on Steam!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115638",
-      "is_external_url": true,
-      "author": "pocketpair_admin",
-      "contents": "Hey, Pal Tamers!The Steam Free Weekend is here! You can play the full game for free until December 14 at 10 AM PST.If you've been wanting to try Palworld, now's your chance! And for those already playing, why not invite a few friends who haven't tried the game yet?Free Weekend Period:December 10 at 10 AM PST – December 14 at 10 AM PSTPlayers will need to purchase the game to continue playing after...",
-      "feedlabel": "Community Announcements",
-      "date": 1796925677,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
       "appid": 1623730
     }
   ]
