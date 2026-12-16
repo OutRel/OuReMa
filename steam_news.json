@@ -81,14 +81,27 @@
   ],
   "war_thunder": [
     {
-      "gid": "1851729137134794",
-      "title": "Planned Technical Works on 16.12.2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134794",
+      "gid": "1852363463724759",
+      "title": "Vehicles, Decals and Decorations Await You in the New Year’s Action Movie Event!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724759",
       "is_external_url": true,
-      "author": "magazine2",
-      "contents": "Hey everyone, on December 16th from 08:00 GMT, the War Thunder game servers may be unavailable due to the release of the Spectre 35 major update!Be sure to catch up on what content is coming in this update by looking at our dev blogs while you wait for your game to download. The major update announcement and full major changelog will be published when the update is released and ready to play.Thank...",
+      "author": "Blitzkrieg Wulf",
+      "contents": "Beneath the night sky, a brilliant blossom of an explosion unfolds. Stunt performers go flying, executing rehearsed somersaults in mid-air, while the camera operator captures the stunt from the perfect angle. “Cut! ... That’s a wrap!”War Thunder is packed with explosions and spectacular action. Step into the director’s chair for your own blockbuster with the rewards from our New Year’s event! Alon...",
       "feedlabel": "Community Announcements",
-      "date": 1797359036,
+      "date": 1797429786,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1852363463723805",
+      "title": "Meet the “Spectre 35” Major Update! ",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723805",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Spectre 35 introduces the F-35 Lightning II jet for all nations aside from the USSR and China, who get the Su-35S and J-35 respectively! These modern jets feature excellent flight performance and advanced air-to-air weaponry, while the F-35 and J-35 feature stealth capabilities, making them supreme contenders in top-tier jet battles. For tank fans, a variety of new armor and vehicles have been add...",
+      "feedlabel": "Community Announcements",
+      "date": 1797412960,
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 236390
@@ -146,19 +159,6 @@
       "contents": "Cyclic switching between aircraft and helicopter cameras can now be customized, and their interfaces have received a number of refinements. Let’s take a closer look at the changes! Camera SwitchingPreviously, cycling through the cameras would take you through all available views on an aircraft or helicopter. However, on some vehicles and in certain modes, some camera views are either never needed ...",
       "feedlabel": "Community Announcements",
       "date": 1797260478,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1851729137129300",
-      "title": "J-35: Blue Shark",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129300",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "The J-35 is China’s fifth-generation fighter jet and one of the featured aircraft of the Spectre 35 update!J-35: A Jet Fighter for China at Rank IXAt a glance:Stealth technologyAdvanced MAWSNew PL-10 missilesA solid arsenal of precision air-to-surface weapons, including anti-radiation and anti-ship missilesNo built-in gun/fixed-forward armamentIntroducing the J-35!The Chinese J-35 is set to join t...",
-      "feedlabel": "Community Announcements",
-      "date": 1797256550,
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 236390
