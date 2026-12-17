@@ -81,6 +81,19 @@
   ],
   "war_thunder": [
     {
+      "gid": "1852363463728866",
+      "title": "The In-Game Winter Sale in War Thunder!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728866",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "The winter holidays are just around the corner, bringing plenty of free time! If you’re planning to spend it in War Thunder, you’ll surely find some new premium vehicles, useful consumables, and a Premium Account handy, all of which are currently available at a discount!In-game discountsEnjoy 50% off on a range of in-game items!When: From December 17th (11:00 GMT) until December 23rd (11:00 GMT).5...",
+      "feedlabel": "Community Announcements",
+      "date": 1797505774,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
       "gid": "1852363463724759",
       "title": "Vehicles, Decals and Decorations Await You in the New Year’s Action Movie Event!",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724759",
@@ -149,19 +162,6 @@
         "ModAct_1425146861_1797333977_0",
         "mod_require_rereview"
       ]
-    },
-    {
-      "gid": "1851729137129583",
-      "title": "Aircraft & Helicopter Camera & Interface Improvements in the Spectre 35 Update!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129583",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Cyclic switching between aircraft and helicopter cameras can now be customized, and their interfaces have received a number of refinements. Let’s take a closer look at the changes! Camera SwitchingPreviously, cycling through the cameras would take you through all available views on an aircraft or helicopter. However, on some vehicles and in certain modes, some camera views are either never needed ...",
-      "feedlabel": "Community Announcements",
-      "date": 1797260478,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
     }
   ],
   "dead_by_daylight": [
