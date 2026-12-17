@@ -1,6 +1,19 @@
 {
   "7_days_to_die": [
     {
+      "gid": "1852363463732743",
+      "title": "ROAM ALONe - Rustmas 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732743",
+      "is_external_url": true,
+      "author": "Errn",
+      "contents": "CHRISTMAS IN-GAME EVENTSeason's Beatings! It's that time of year again when the sound of jingle bells is almost as exciting as a distant rocket raid. From all of us at Facepunch, Merry Christmas and a Happy New Year! Thank you for another year of farming, fighting, and making questionable decisions - Rustmas has officially arrived on the island!For those spending their first Rustmas with us, here'...",
+      "feedlabel": "Community Announcements",
+      "date": 1797531984,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 252490
+    },
+    {
       "gid": "1851095567579575",
       "title": "For Rust's 13th birthday, the survival game gets a new subscription, a tech-tree shakeup, and tattoos",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1851095567579575",
@@ -64,22 +77,38 @@
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 252490
-    },
-    {
-      "gid": "1845383656387132",
-      "title": "New Rust update adds livestock, slows the race to vehicles, and finally gives spoiled meat a use",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1845383656387132",
-      "is_external_url": true,
-      "author": "editor@pcgamesn.com",
-      "contents": "The Rust October update adds cows and sheep, along with a biofuel generator, smaller critters, and new loot rooms in the survival game. Read the full story on PCGamesN: <a href=\"https://www.pcgamesn.com/rust/livestock-update-october-2026\">New Rust update adds livestock, slows the race to vehicles, and finally gives spoiled meat a use</a> ",
-      "feedlabel": "PCGamesN",
-      "date": 1790958083,
-      "feedname": "PCGamesN",
-      "feed_type": 0,
-      "appid": 252490
     }
   ],
   "war_thunder": [
+    {
+      "gid": "1852363463729669",
+      "title": "Update 2.63.0.15",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729669",
+      "is_external_url": true,
+      "author": "magazine2",
+      "contents": "AircraftFokker D.VII, SPAD S.XIII — a bug that caused the planes to be in a different research tree and the SPAD S.XIII to become unavailable has been fixed. (Report).J-35 — a bug that caused the radar to stop cueing the targets for missiles after switching the scan mode has been fixed. (Report). A bug that caused some instruments in the cockpit to use imperial and not metric system has been fixed...",
+      "feedlabel": "Community Announcements",
+      "date": 1797516148,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390,
+      "tags": [
+        "patchnotes"
+      ]
+    },
+    {
+      "gid": "1852363463729661",
+      "title": "The Snowman for Silver Lions!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729661",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "A cheerful snowman is a true symbol of winter, just one look at him is enough to lift your spirits! But this snowman is no ordinary one, as he’s hiding one of many gifts inside. What will he bestow upon you this time? The Snowman can be purchased in the in-game Item Shop for Silver Lions from December 17th (11:00 GMT) until January 13th (11:00 GMT). It can only be purchased by players who have at ...",
+      "feedlabel": "Community Announcements",
+      "date": 1797516058,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
     {
       "gid": "1852363463728866",
       "title": "The In-Game Winter Sale in War Thunder!",
@@ -131,40 +160,25 @@
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 236390
-    },
-    {
-      "gid": "1851729137133672",
-      "title": "A New Category of Decals: Damage Decals!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133672",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Your tank can now look as if it’s been through a real meat grinder, and come out even tougher! Meet a new type of decal called Damage Decals, these add 3D shell impact damage to your tank armor, like dents, chips and even lodged shells!You can find these new additions in the “Damage Decals” section under the “Decals” category in the customization menu. Since these decals are 3D, you can rotate and...",
-      "feedlabel": "Community Announcements",
-      "date": 1797344480,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1851729137133104",
-      "title": "The Vickers GBT 155 is Available at a Discount for Golden Eagles!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133104",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "In 1982, Vickers introduced the GBT 155, a 155 mm howitzer system designed to be mounted on the chassis of various British tanks. While this SPG failed to attract interest from potential buyers, its subsequent development served as the basis for the AS90, which entered service with the British Army in 1992. On December 15th 1998, the UK Ministry of Defence commissioned further enhancements to the ...",
-      "feedlabel": "Community Announcements",
-      "date": 1797333349,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390,
-      "tags": [
-        "mod_reviewed",
-        "ModAct_1425146861_1797333977_0",
-        "mod_require_rereview"
-      ]
     }
   ],
   "dead_by_daylight": [
+    {
+      "gid": "1852363463730017",
+      "title": "Live Balance Update | December 17, 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730017",
+      "is_external_url": true,
+      "author": "Goblin_BHVR",
+      "contents": "As the end of the year approaches, we wanted to leave you with one more Live Balance treat. Building on last week's changes, a combination of internal Killer data and your feedback (seriously, thank you!) has helped shape some additional tweaks to those Killers. It's important to remember that while the Backend Tunables system allows us to make small number adjustments to Killers and basekit value...",
+      "feedlabel": "Community Announcements",
+      "date": 1797519766,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 381210,
+      "tags": [
+        "patchnotes"
+      ]
+    },
     {
       "gid": "1851729137133696",
       "title": "Steam Global Top Sellers for week of 8 Dec — 15 December 2026",
@@ -234,19 +248,6 @@
       "date": 1796745646,
       "feedname": "steam_community_announcements",
       "feed_type": 1,
-      "appid": 381210
-    },
-    {
-      "gid": "1851095567572082",
-      "title": "Dead by Daylight переделала образ 2B из NieR: Automata после критики игроков - обновлённый костюм стал ближе к оригиналу",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567572082",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Behaviour Interactive выпустила патч 10.3.1 для Dead by Daylight, в котором не только исправила ряд ошибок и добавила новые возможности, но и переработала легендарный костюм 2B для Фэн Мин. Разработчики изменили внешний вид героини после недовольства поклонников NieR: Automata, посчитавших первоначальную версию слишком далёкой от оригинального дизайна. Костюм появился в игре 6 октября вместе с обл...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1796287295,
-      "feedname": "PlayGround.ru - официальная группа",
-      "feed_type": 0,
       "appid": 381210
     }
   ],
@@ -344,6 +345,36 @@
   ],
   "palworld": [
     {
+      "gid": "1852363463732475",
+      "title": "Palworld Is 30% OFF in the Steam Winter Sale!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732475",
+      "is_external_url": true,
+      "author": "pocketpair_admin",
+      "contents": "Pal Tamers! The Steam Winter Sale is here! Palworld is now 30% OFF until January 4, 2027, at 10 AM PST!■ Side by Side Is Out Now!Our latest update, v1.1 Side by Side, was released on December 15! You can now recruit familiar tower bosses, including Zoe, and take your former rivals along on new adventures! Whether you're new to Palworld or returning to the Palpagos Islands, we hope you'll enjoy spe...",
+      "feedlabel": "Community Announcements",
+      "date": 1797530954,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 1623730
+    },
+    {
+      "gid": "1852363463731254",
+      "title": "Palworld Nominated for Two Steam Awards! Cast Your Votes!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731254",
+      "is_external_url": true,
+      "author": "pocketpair_admin",
+      "contents": "Pal Tamers!Thanks to your support, Palworld has been nominated in two categories at the 2026 Steam Awards!- Just Five More Minutes Award- Best Handheld Game AwardWhether you've lost track of time building your base or taken your Pals on the go, we hope you've been enjoying your adventures in Palworld.Thank you to everyone who nominated us and to all our players around the world for your continued ...",
+      "feedlabel": "Community Announcements",
+      "date": 1797530435,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 1623730,
+      "tags": [
+        "steam_award_vote_request",
+        "mod_hide_library_overview"
+      ]
+    },
+    {
       "gid": "1851729137133102",
       "title": "Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1851729137133102",
@@ -393,32 +424,6 @@
       "date": 1797303864,
       "feedname": "steam_community_announcements",
       "feed_type": 1,
-      "appid": 1623730
-    },
-    {
-      "gid": "1851729137123556",
-      "title": "Palworld получила новый трейлер обновления Side by Side - теперь боссы башен смогут стать вашими союзниками",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137123556",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Pocketpair представила новый трейлер крупного обновления 1.1 для Palworld под названием Side by Side. Главной особенностью показанного ролика стала возможность вербовать боссов башен, которые раньше выступали исключительно в роли противников. Теперь знакомые по сражениям персонажи смогут присоединиться к отряду и сопровождать игроков в приключениях. Обновление выйдет 15 декабря и станет одним из з...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1797090752,
-      "feedname": "PlayGround.ru - официальная группа",
-      "feed_type": 0,
-      "appid": 1623730
-    },
-    {
-      "gid": "1851729137116000",
-      "title": "Palworld стала временно бесплатной в Steam до 15 декабря в честь выхода обновления v1.1",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137116000",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Разработчики Palworld объявили о временной бесплатной игре в Steam. Попробовать проект можно с сегодняшнего дня до 15 декабря. Акция приурочена к скорому выходу обновления v1.1 Side by Side, которое станет доступно 15 декабря. Также в честь грядущего апдейта в Steam действует скидка 30 % на игру. Разработчики предлагают воспользоваться бесплатным периодом тем, кто ещё не определился с покупкой, хо...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1796930930,
-      "feedname": "PlayGround.ru - официальная группа",
-      "feed_type": 0,
       "appid": 1623730
     }
   ]
