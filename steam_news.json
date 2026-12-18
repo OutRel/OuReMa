@@ -81,6 +81,35 @@
   ],
   "war_thunder": [
     {
+      "gid": "1852363463737288",
+      "title": "New Year’s Action Movie: HIMAG",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737288",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Today we’ll tell you about the main tank reward in the New Year’s Action Movie event. Meet the fastest tank in the game, the HIMAG!HIMAG: An Event Vehicle Light Tank for the USA at Rank VIIAt a glance:Speeds of up to 115 km/h and high power-to-weight ratio6 rounds from the ready-use ammunition stowage fired in 6 secondsGun depression angle of -20 degreesAdjustable suspensionLaser rangefinder, stab...",
+      "feedlabel": "Community Announcements",
+      "date": 1797602469,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1852363463736931",
+      "title": "Update 2.63.0.21",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736931",
+      "is_external_url": true,
+      "author": "magazine2",
+      "contents": "AircraftF-35A (all variants), F-35I, F-15C Golden Eagle, F-15EX, F-15IA Ra’am II, EF-2000 (AESA), Typhoon (AESA), F-2000A (AESA), Su-35S, Su-30SM2, J-35, J-16, J-15T, Rafale (all variants), JAS39E — the Battle Rating in Ground Realistic Battles has been increased from 14.0 to 14.3. The Battle Rating in Air Battles game modes has been increased from 15.0 to 15.3.F/A-18E, F/A-18F, Su-30SM, Su-30MKM ...",
+      "feedlabel": "Community Announcements",
+      "date": 1797597140,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390,
+      "tags": [
+        "patchnotes"
+      ]
+    },
+    {
       "gid": "1852363463736590",
       "title": "Festive Gifts and Promotions in War Thunder!",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736590",
@@ -134,32 +163,6 @@
       "tags": [
         "patchnotes"
       ]
-    },
-    {
-      "gid": "1852363463729661",
-      "title": "The Snowman for Silver Lions!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729661",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "A cheerful snowman is a true symbol of winter, just one look at him is enough to lift your spirits! But this snowman is no ordinary one, as he’s hiding one of many gifts inside. What will he bestow upon you this time? The Snowman can be purchased in the in-game Item Shop for Silver Lions from December 17th (11:00 GMT) until January 13th (11:00 GMT). It can only be purchased by players who have at ...",
-      "feedlabel": "Community Announcements",
-      "date": 1797516058,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1852363463728866",
-      "title": "The In-Game Winter Sale in War Thunder!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728866",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "The winter holidays are just around the corner, bringing plenty of free time! If you’re planning to spend it in War Thunder, you’ll surely find some new premium vehicles, useful consumables, and a Premium Account handy, all of which are currently available at a discount!In-game discountsEnjoy 50% off on a range of in-game items!When: From December 17th (11:00 GMT) until December 23rd (11:00 GMT).5...",
-      "feedlabel": "Community Announcements",
-      "date": 1797505774,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
     }
   ],
   "dead_by_daylight": [
@@ -342,6 +345,19 @@
   ],
   "palworld": [
     {
+      "gid": "1852363463738516",
+      "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1852363463738516",
+      "is_external_url": true,
+      "author": "Andy Chalk",
+      "contents": "This is a strange one: Just a few days after <a href=\"https://www.pcgamer.com/palworld/\" target=\"_blank\">Palworld</a> launched on the Epic Games Store, and literally hours before a planned Fortnite collaboration was set to kick off, the game has been removed, and the collaboration cancelled... <a href=\"https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/?utm_source=steam&utm_medium=referral\" target=\"_blank\">Read more.</a>",
+      "feedlabel": "PC Gamer",
+      "date": 1797617417,
+      "feedname": "PC Gamer",
+      "feed_type": 0,
+      "appid": 1623730
+    },
+    {
       "gid": "1852363463736102",
       "title": "Epic Games удалила Palworld из своего магазина и отменила коллаборацию с Fortnite",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463736102",
@@ -407,19 +423,6 @@
       "feedlabel": "GamingOnLinux",
       "date": 1797323835,
       "feedname": "GamingOnLinux",
-      "feed_type": 0,
-      "appid": 1623730
-    },
-    {
-      "gid": "1851729137132354",
-      "title": "Palworld получила первое крупное обновление после релиза - теперь можно приручить боссов башен и многое другое",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137132354",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Pocketpair выпустила обновление v1.1 SIDE BY SIDE для Palworld — первое крупное обновление с момента полноценного релиза игры. Разработчики решили не повышать максимальный уровень персонажей, а сосредоточились на новом контенте и улучшении уже существующих механик. Главная особенность патча — возможность сделать компаньонами всех боссов башен, которые прежде выступали противниками. После победы на...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1797322613,
-      "feedname": "PlayGround.ru - официальная группа",
       "feed_type": 0,
       "appid": 1623730
     }
