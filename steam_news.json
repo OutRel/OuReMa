@@ -81,6 +81,45 @@
   ],
   "war_thunder": [
     {
+      "gid": "1852363463736590",
+      "title": "Festive Gifts and Promotions in War Thunder!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736590",
+      "is_external_url": true,
+      "author": "magazine2",
+      "contents": "The winter holiday celebrations are underway, so come join the fun! Decorations, decals, and four vehicles await you in the New Year’s Action Movie event. You can now pick up some awesome hardware in-game at half price, and it’s the perfect time to spend some spare Silver Lions on Snowmen silver trophies. Don’t forget to add a quirky gnome to your favorite tank. And stay tuned, because there’s ano...",
+      "feedlabel": "Community Announcements",
+      "date": 1797591929,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1852363463736164",
+      "title": "War Thunder Steam Community Spotlight — 17th Edition!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736164",
+      "is_external_url": true,
+      "author": "magazine2",
+      "contents": "Welcome to the 17th edition of the War Thunder Steam Community Spotlight!The War Thunder Steam Community Management Team have seen some of your fantastic screenshots and artwork uploaded to the Steam Community Hub! Once again, we’ve collected our favorites and wanted to share them with all of you. Want more? Also check out the previous editions for more cool content.If you have a scale model to sh...",
+      "feedlabel": "Community Announcements",
+      "date": 1797586348,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1852363463735835",
+      "title": "War Thunder получила подлодки, F-35 и Су-35С - обновление \"Спектр 35\" заметно расширило морские и воздушные сражения",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463735835",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Gaijin Entertainment выпустила крупное обновление «Спектр 35» для War Thunder. Главной особенностью патча стало появление подводных лодок — совершенно нового класса техники, который должен изменить привычный ритм морских сражений. Одновременно в игре появились современные истребители, новые бронемашины, дополнительные локации и целый ряд изменений игровых механик. Первыми исследовать подводный фло...",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1797581564,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 236390
+    },
+    {
       "gid": "1852363463729669",
       "title": "Update 2.63.0.15",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729669",
@@ -118,45 +157,6 @@
       "contents": "The winter holidays are just around the corner, bringing plenty of free time! If you’re planning to spend it in War Thunder, you’ll surely find some new premium vehicles, useful consumables, and a Premium Account handy, all of which are currently available at a discount!In-game discountsEnjoy 50% off on a range of in-game items!When: From December 17th (11:00 GMT) until December 23rd (11:00 GMT).5...",
       "feedlabel": "Community Announcements",
       "date": 1797505774,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1852363463724759",
-      "title": "Vehicles, Decals and Decorations Await You in the New Year’s Action Movie Event!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724759",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Beneath the night sky, a brilliant blossom of an explosion unfolds. Stunt performers go flying, executing rehearsed somersaults in mid-air, while the camera operator captures the stunt from the perfect angle. “Cut! ... That’s a wrap!”War Thunder is packed with explosions and spectacular action. Step into the director’s chair for your own blockbuster with the rewards from our New Year’s event! Alon...",
-      "feedlabel": "Community Announcements",
-      "date": 1797429786,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1852363463723805",
-      "title": "Meet the “Spectre 35” Major Update! ",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723805",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Spectre 35 introduces the F-35 Lightning II jet for all nations aside from the USSR and China, who get the Su-35S and J-35 respectively! These modern jets feature excellent flight performance and advanced air-to-air weaponry, while the F-35 and J-35 feature stealth capabilities, making them supreme contenders in top-tier jet battles. For tank fans, a variety of new armor and vehicles have been add...",
-      "feedlabel": "Community Announcements",
-      "date": 1797412960,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1851729137134235",
-      "title": "Fair Play: December 2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134235",
-      "is_external_url": true,
-      "author": "magazine2",
-      "contents": "Your reports and our anti-cheat systems continue to help us in the fight against cheaters. As is tradition, we’re sharing information about the bans issued since last Fair Play. If you want to help rid War Thunder of cheaters and unsportsmanlike players, you can learn how to submit a report and how our anti-cheat system works on our wiki.Banned accountsSince our last fair play update, we have bann...",
-      "feedlabel": "Community Announcements",
-      "date": 1797352288,
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 236390
@@ -253,6 +253,19 @@
   ],
   "conan_exiles": [
     {
+      "gid": "1852363463736518",
+      "title": "The Funcom Steam Winter Sale is live! ☃️",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736518",
+      "is_external_url": true,
+      "author": "Kvistan88",
+      "contents": "The Steam Winter Sale 2026 is here!It is starting to get bikkjekaldt as they say here in Norway, which is a great excuse to stay inside and play videogames. Your weather may be different, but we believe everyone can find a reason to get a hold of some of these games with these discounts!The sale runs from December 17 to January 4, so don’t miss your chance to grab your next adventure. Our discount...",
+      "feedlabel": "Community Announcements",
+      "date": 1797590944,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 440900
+    },
+    {
       "gid": "1851095567587605",
       "title": "Conan Exiles Enhanced Community Update - December 2026",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567587605",
@@ -325,25 +338,22 @@
       "feedname": "PlayGround.ru - официальная группа",
       "feed_type": 0,
       "appid": 440900
-    },
-    {
-      "gid": "1849458702686207",
-      "title": "(Re-release) November Hotfix 3.1.1",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702686207",
-      "is_external_url": true,
-      "author": "Dana",
-      "contents": "Greetings Exiles, After yesterday's rollback from hotfix 3.1.1 to patch 3.1.0, we are re-releasing hotfix 3.1.1 with the previous fixes plus these additions: Fixed the versioning mismatch that was causing the game to display the 'client outdated' error.Doubled the xp and harvesting multiplier on all official servers until 19th of November. Thank you for all your patience and understanding while we...",
-      "feedlabel": "Community Announcements",
-      "date": 1794748023,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 440900,
-      "tags": [
-        "patchnotes"
-      ]
     }
   ],
   "palworld": [
+    {
+      "gid": "1852363463736102",
+      "title": "Epic Games удалила Palworld из своего магазина и отменила коллаборацию с Fortnite",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463736102",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Epic Games Store сообщила, что не сможет выдать обещанный костюм Depresso для Fortnite, и удалила Palworld из магазина. В официальном аккаунте Epic Games в X говорится, что проблема возникла на стороне компании. «Мы допустили ошибку на своей стороне и не можем доставить костюм Depresso нашим игрокам, как обещали. Тем, кто приобрёл Palworld, пока игра была доступна, Epic вернёт деньги за покупку и ...",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1797585045,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 1623730
+    },
     {
       "gid": "1852363463732475",
       "title": "Palworld Is 30% OFF in the Steam Winter Sale!",
@@ -411,19 +421,6 @@
       "date": 1797322613,
       "feedname": "PlayGround.ru - официальная группа",
       "feed_type": 0,
-      "appid": 1623730
-    },
-    {
-      "gid": "1851729137131696",
-      "title": "Palworld: Side by Side Is Out Now",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137131696",
-      "is_external_url": true,
-      "author": "pocketpair_admin",
-      "contents": "Pal Tamers! Today, we are excited to release Palworld v1.1: SIDE BY SIDE, our first major update since the full release of Palworld! We are not raising the level cap in this update. Instead, we’ve focused on adding things you’ve been asking us for and improving some of the things you do every day in Palworld. We wanted these changes to make Palworld better to play now and give us a stronger founda...",
-      "feedlabel": "Community Announcements",
-      "date": 1797303864,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
       "appid": 1623730
     }
   ]
