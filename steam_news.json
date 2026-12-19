@@ -81,6 +81,32 @@
   ],
   "war_thunder": [
     {
+      "gid": "1852363463740432",
+      "title": "Infantry in War Thunder: Testing Confrontation in the Fourth Phase!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740432",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "Hello everyone! We’re ready for the fourth stage of the closed beta test for War Thunder’s infantry. Today, we’ll tell you about the new Confrontation mode and several other changes. If you haven’t taken part in the testing yet, now is the perfect time to apply!Who is Confrontation for?Confrontation is a new, large-scale infantry mode. We designed it for players who find short, multi-point skirmis...",
+      "feedlabel": "Community Announcements",
+      "date": 1797663624,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1852363463740385",
+      "title": "Screenshot Competition – Spectre 35!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740385",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "{STEAM_CLAN_IMAGE}/4649813/d66fbf64694823ff8108572f51a5f97fb097c0db.png Welcome to the 255th War Thunder Steam Screenshot Competition! Your screenshots last week were fantastic! This week brought the last major update of 2026, Spectre 35. There are many new vehicles as well as some new and reworked locations to take a closer look at! Pick out your favorite new vehicle or showcase any of your old f...",
+      "feedlabel": "Community Announcements",
+      "date": 1797662135,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
       "gid": "1852363463737288",
       "title": "New Year’s Action Movie: HIMAG",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737288",
@@ -134,35 +160,6 @@
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 236390
-    },
-    {
-      "gid": "1852363463735835",
-      "title": "War Thunder получила подлодки, F-35 и Су-35С - обновление \"Спектр 35\" заметно расширило морские и воздушные сражения",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463735835",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Gaijin Entertainment выпустила крупное обновление «Спектр 35» для War Thunder. Главной особенностью патча стало появление подводных лодок — совершенно нового класса техники, который должен изменить привычный ритм морских сражений. Одновременно в игре появились современные истребители, новые бронемашины, дополнительные локации и целый ряд изменений игровых механик. Первыми исследовать подводный фло...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1797581564,
-      "feedname": "PlayGround.ru - официальная группа",
-      "feed_type": 0,
-      "appid": 236390
-    },
-    {
-      "gid": "1852363463729669",
-      "title": "Update 2.63.0.15",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729669",
-      "is_external_url": true,
-      "author": "magazine2",
-      "contents": "AircraftFokker D.VII, SPAD S.XIII — a bug that caused the planes to be in a different research tree and the SPAD S.XIII to become unavailable has been fixed. (Report).J-35 — a bug that caused the radar to stop cueing the targets for missiles after switching the scan mode has been fixed. (Report). A bug that caused some instruments in the cockpit to use imperial and not metric system has been fixed...",
-      "feedlabel": "Community Announcements",
-      "date": 1797516148,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390,
-      "tags": [
-        "patchnotes"
-      ]
     }
   ],
   "dead_by_daylight": [
