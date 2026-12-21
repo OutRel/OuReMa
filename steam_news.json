@@ -81,6 +81,19 @@
   ],
   "war_thunder": [
     {
+      "gid": "1852363463746261",
+      "title": "В War Thunder начнётся четвёртый этап тестирования пехоты - разработчики представили масштабный режим \"Противостояние\"",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463746261",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Gaijin Entertainment готовит четвёртый этап закрытого бета-тестирования пехотных боёв War Thunder. Его запуск запланирован на следующую неделю, а главным нововведением станет режим «Противостояние», рассчитанный на продолжительные сражения с более сложной тактической составляющей. В отличие от коротких матчей за несколько точек, здесь командам предстоит постепенно продвигаться по большой карте, за...",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1797826751,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 236390
+    },
+    {
       "gid": "1852363463740432",
       "title": "Infantry in War Thunder: Testing Confrontation in the Fourth Phase!",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740432",
@@ -144,19 +157,6 @@
       "contents": "The winter holiday celebrations are underway, so come join the fun! Decorations, decals, and four vehicles await you in the New Year’s Action Movie event. You can now pick up some awesome hardware in-game at half price, and it’s the perfect time to spend some spare Silver Lions on Snowmen silver trophies. Don’t forget to add a quirky gnome to your favorite tank. And stay tuned, because there’s ano...",
       "feedlabel": "Community Announcements",
       "date": 1797591929,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1852363463736164",
-      "title": "War Thunder Steam Community Spotlight — 17th Edition!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736164",
-      "is_external_url": true,
-      "author": "magazine2",
-      "contents": "Welcome to the 17th edition of the War Thunder Steam Community Spotlight!The War Thunder Steam Community Management Team have seen some of your fantastic screenshots and artwork uploaded to the Steam Community Hub! Once again, we’ve collected our favorites and wanted to share them with all of you. Want more? Also check out the previous editions for more cool content.If you have a scale model to sh...",
-      "feedlabel": "Community Announcements",
-      "date": 1797586348,
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 236390
