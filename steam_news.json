@@ -81,6 +81,19 @@
   ],
   "war_thunder": [
     {
+      "gid": "1852363463746369",
+      "title": "В War Thunder переработают звуки пехотных боёв и настройки управления - противников станет проще услышать в зданиях",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463746369",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Четвёртый этап тестирования пехоты War Thunder принесёт не только новый режим «Противостояние», но и ряд изменений, направленных на улучшение управления и восприятия происходящего на поле боя. Gaijin Entertainment отдельно поработала над звуковой системой, которая должна помочь точнее определять положение противников и союзников. Разработчики улучшили вертикальное позиционирование звуков перемещен...",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1797830188,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 236390
+    },
+    {
       "gid": "1852363463746261",
       "title": "В War Thunder начнётся четвёртый этап тестирования пехоты - разработчики представили масштабный режим \"Противостояние\"",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463746261",
@@ -147,19 +160,6 @@
       "tags": [
         "patchnotes"
       ]
-    },
-    {
-      "gid": "1852363463736590",
-      "title": "Festive Gifts and Promotions in War Thunder!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736590",
-      "is_external_url": true,
-      "author": "magazine2",
-      "contents": "The winter holiday celebrations are underway, so come join the fun! Decorations, decals, and four vehicles await you in the New Year’s Action Movie event. You can now pick up some awesome hardware in-game at half price, and it’s the perfect time to spend some spare Silver Lions on Snowmen silver trophies. Don’t forget to add a quirky gnome to your favorite tank. And stay tuned, because there’s ano...",
-      "feedlabel": "Community Announcements",
-      "date": 1797591929,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
     }
   ],
   "dead_by_daylight": [
@@ -342,6 +342,22 @@
   ],
   "palworld": [
     {
+      "gid": "1852363463746461",
+      "title": "v1.1.1: Bug fixes",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746461",
+      "is_external_url": true,
+      "author": "pocketpair_admin",
+      "contents": "Palworld version v1.1.1 has been released!＝＝＝▼Bug Fixes・Fixed an issue where ceilings, floors, and walls were missing in some dungeons on Sakurajima.・Fixed an issue where players could not place Fake Gold Bars, Schematics, or various Sphere Models on tables while standing on the ground.・Fixed an issue where the Ancient Workbench, Ancient Material Synthesizer, and Ancient Furnace, which require ele...",
+      "feedlabel": "Community Announcements",
+      "date": 1797833145,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 1623730,
+      "tags": [
+        "patchnotes"
+      ]
+    },
+    {
       "gid": "1852363463738516",
       "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1852363463738516",
@@ -407,19 +423,6 @@
       "feedlabel": "PC Gamer",
       "date": 1797333041,
       "feedname": "PC Gamer",
-      "feed_type": 0,
-      "appid": 1623730
-    },
-    {
-      "gid": "1851729137132439",
-      "title": "Palworld: Side by Side free expansion is out now",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851729137132439",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Palworld: Side by Side (version 1.1) is now available for the open-world survival crafting and monster-collecting game. Read the full article here: https://www.gamingonlinux.com/2026/12/palworld-side-by-side-free-expansion-is-out-now/ ",
-      "feedlabel": "GamingOnLinux",
-      "date": 1797323835,
-      "feedname": "GamingOnLinux",
       "feed_type": 0,
       "appid": 1623730
     }
