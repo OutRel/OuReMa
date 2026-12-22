@@ -81,6 +81,35 @@
   ],
   "war_thunder": [
     {
+      "gid": "1852363463751693",
+      "title": "Update 2.63.0.32",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751693",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "AircraftWhen spawning in or switching to a plane or helicopter, the camera now uses the first view in the corresponding list of camera views available for cycling, instead of the default view for the game mode.AGM-154A, AGM-154A1, AIM-9X Block 2, IRIS-T, Kh-69, R-73, ASRAAM, CM-102, PL-10 — the trolleys used to display these weapons in the hangar and the positioning of the weapons on them have bee...",
+      "feedlabel": "Community Announcements",
+      "date": 1797951452,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390,
+      "tags": [
+        "patchnotes"
+      ]
+    },
+    {
+      "gid": "1852363463751529",
+      "title": "В пехоте War Thunder появятся мобильные точки возрождения на БТР - бронетранспортёры смогут перевозить до 10 солдат",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463751529",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Gaijin Entertainment раскрыла подробности техники, которая будет доступна пехоте в новом режиме «Противостояние» для War Thunder. Помимо внедорожников и грузовиков снабжения, игроки смогут использовать бронетранспортёры, способные перевозить целое отделение и служить мобильными точками возрождения. БТР рассчитан на перевозку до 10 бойцов в десантном отделении. Его главная особенность — возможность...",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1797948457,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 236390
+    },
+    {
       "gid": "1852363463746369",
       "title": "В War Thunder переработают звуки пехотных боёв и настройки управления - противников станет проще услышать в зданиях",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463746369",
@@ -131,38 +160,22 @@
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 236390
-    },
-    {
-      "gid": "1852363463737288",
-      "title": "New Year’s Action Movie: HIMAG",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737288",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Today we’ll tell you about the main tank reward in the New Year’s Action Movie event. Meet the fastest tank in the game, the HIMAG!HIMAG: An Event Vehicle Light Tank for the USA at Rank VIIAt a glance:Speeds of up to 115 km/h and high power-to-weight ratio6 rounds from the ready-use ammunition stowage fired in 6 secondsGun depression angle of -20 degreesAdjustable suspensionLaser rangefinder, stab...",
-      "feedlabel": "Community Announcements",
-      "date": 1797602469,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1852363463736931",
-      "title": "Update 2.63.0.21",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736931",
-      "is_external_url": true,
-      "author": "magazine2",
-      "contents": "AircraftF-35A (all variants), F-35I, F-15C Golden Eagle, F-15EX, F-15IA Ra’am II, EF-2000 (AESA), Typhoon (AESA), F-2000A (AESA), Su-35S, Su-30SM2, J-35, J-16, J-15T, Rafale (all variants), JAS39E — the Battle Rating in Ground Realistic Battles has been increased from 14.0 to 14.3. The Battle Rating in Air Battles game modes has been increased from 15.0 to 15.3.F/A-18E, F/A-18F, Su-30SM, Su-30MKM ...",
-      "feedlabel": "Community Announcements",
-      "date": 1797597140,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390,
-      "tags": [
-        "patchnotes"
-      ]
     }
   ],
   "dead_by_daylight": [
+    {
+      "gid": "1852363463751948",
+      "title": "Art Wishes You a Very Bloody Holiday!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751948",
+      "is_external_url": true,
+      "author": "Omnia_BHVR",
+      "contents": "Happiness isn't found under a tree; it's found hanging on a hook near a mime in a Santa costume. Celebrate the season of giving with a special holiday gift from your dear friend Art the Clown. Season's Bleedings Wrap up the year with a feast for the ages. The Blood Feast is back to help you paint The Fog red with 3x the Bloodpoints from now until January 5. Art's Messing With You… In the Best Way ...",
+      "feedlabel": "Community Announcements",
+      "date": 1797955528,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 381210
+    },
     {
       "gid": "1852363463730017",
       "title": "Live Balance Update | December 17, 2026",
@@ -236,19 +249,6 @@
         "ModAct_1827889981_1796921127_0",
         "mod_require_rereview"
       ]
-    },
-    {
-      "gid": "1851095567591880",
-      "title": "10.3.2 | Bugfix Patch",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591880",
-      "is_external_url": true,
-      "author": "Goblin_BHVR",
-      "contents": "ContentKiller UpdatesThe TerrifierReduced Bag of Toys cooldown to 8s. (was 10s)Reduced the maximum Deadliness cap for Toys to 5 points. (was 6 points)Endurance now protects Survivors from damage but no longer prevents Torture. The most recently applied Torture effect will still afflict the Survivor.Flail can now hit multiple Survivors and obstructions doesn't end the swing.Reduced the cooldown red...",
-      "feedlabel": "Community Announcements",
-      "date": 1796745646,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 381210
     }
   ],
   "conan_exiles": [
