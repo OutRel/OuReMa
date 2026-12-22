@@ -342,6 +342,19 @@
   ],
   "palworld": [
     {
+      "gid": "1852363463749721",
+      "title": "В Pocketpair признали, что фанатам Palworld уже мало обычных обновлений, и задумались о следующей крупной игре",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463749721",
+      "is_external_url": true,
+      "author": "",
+      "contents": "Директор по коммуникациям и издательству студии Pocketpair Джон Бакли рассказал о сложном выборе, перед которым оказалась команда после выхода крупных обновлений для Palworld. По его словам, у разработчиков накопилось огромное количество масштабных идей, однако технические ограничения текущей версии игры и устаревшие консоли не позволяют реализовать их в рамках обычных патчей. Ситуация наглядно пр...",
+      "feedlabel": "PlayGround.ru - официальная группа",
+      "date": 1797900309,
+      "feedname": "PlayGround.ru - официальная группа",
+      "feed_type": 0,
+      "appid": 1623730
+    },
+    {
       "gid": "1852363463746461",
       "title": "v1.1.1: Bug fixes",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746461",
@@ -412,19 +425,6 @@
         "steam_award_vote_request",
         "mod_hide_library_overview"
       ]
-    },
-    {
-      "gid": "1851729137133102",
-      "title": "Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1851729137133102",
-      "is_external_url": true,
-      "author": "Rick Lane",
-      "contents": "<a href=\"https://www.pcgamer.com/palworld/\">Palworld</a>'s first major update since 1.0 has arrived. Developer Pocketpair warned in August that it wouldn't spend a year making a 'massive update' following the creature collect-a-thon's departure from Early Access, and true to that, <a href=\"https://store.steampowered.com/news/app/1623730/view/674013973523203753?l=english\" target=\"_blank\">patch 1.1</a> isn't as beefy as the game's final alpha update. That said, I think Pocketpair might have undersold the update slightly, as there are some notable changes h...",
-      "feedlabel": "PC Gamer",
-      "date": 1797333041,
-      "feedname": "PC Gamer",
-      "feed_type": 0,
-      "appid": 1623730
     }
   ]
 }
