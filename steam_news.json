@@ -81,6 +81,38 @@
   ],
   "war_thunder": [
     {
+      "gid": "1852363463754883",
+      "title": "Get 50% Off a Wide Range of Packs during the Steam Winter Sale!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754883",
+      "is_external_url": true,
+      "author": "CyberStonka",
+      "contents": "This Winter Sale is even more special than before! In addition to the starter packs for every nation, which have appeared in past sales, there are now three new packs featuring high-rank vehicles!When: From December 23rd (11:00 GMT) until January 4th (18:00)50% discount on starter packs for all nations50% discount on the F-14D, Puma u14, and Su-30MK2 AMV packs The Winter Sale in the Gaijin Store!A...",
+      "feedlabel": "Community Announcements",
+      "date": 1798024123,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
+      "gid": "1852363463754686",
+      "title": "Trade Your Tracks for Skis in the New Year’s Aerosledge Event!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754686",
+      "is_external_url": true,
+      "author": "Blitzkrieg Wulf",
+      "contents": "❄ What has four skis, an aircraft engine and a machine gun on the roof? This New Year, take the controls of the NKL-26, one of World War II’s most unusual combat vehicles! ❄From December 23rd (11:00 GMT) until January 2nd (11:00 GMT). How to play Open Events & Tournaments, select “Aerosledge” and click “Take part”. You’ll recognize \\ from Ground Battles. There are three points to capture, but this...",
+      "feedlabel": "Community Announcements",
+      "date": 1798020914,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390,
+      "tags": [
+        "mod_reviewed",
+        "ModAct_1526778620_1798022131_0",
+        "ModAct_1526778620_1798025293_4",
+        "mod_require_rereview"
+      ]
+    },
+    {
       "gid": "1852363463751693",
       "title": "Update 2.63.0.32",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751693",
@@ -133,32 +165,6 @@
       "date": 1797826751,
       "feedname": "PlayGround.ru - официальная группа",
       "feed_type": 0,
-      "appid": 236390
-    },
-    {
-      "gid": "1852363463740432",
-      "title": "Infantry in War Thunder: Testing Confrontation in the Fourth Phase!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740432",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "Hello everyone! We’re ready for the fourth stage of the closed beta test for War Thunder’s infantry. Today, we’ll tell you about the new Confrontation mode and several other changes. If you haven’t taken part in the testing yet, now is the perfect time to apply!Who is Confrontation for?Confrontation is a new, large-scale infantry mode. We designed it for players who find short, multi-point skirmis...",
-      "feedlabel": "Community Announcements",
-      "date": 1797663624,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390
-    },
-    {
-      "gid": "1852363463740385",
-      "title": "Screenshot Competition – Spectre 35!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740385",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "{STEAM_CLAN_IMAGE}/4649813/d66fbf64694823ff8108572f51a5f97fb097c0db.png Welcome to the 255th War Thunder Steam Screenshot Competition! Your screenshots last week were fantastic! This week brought the last major update of 2026, Spectre 35. There are many new vehicles as well as some new and reworked locations to take a closer look at! Pick out your favorite new vehicle or showcase any of your old f...",
-      "feedlabel": "Community Announcements",
-      "date": 1797662135,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
       "appid": 236390
     }
   ],
