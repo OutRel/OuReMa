@@ -81,6 +81,19 @@
   ],
   "war_thunder": [
     {
+      "gid": "1852363463755807",
+      "title": "40 New User-Created Camouflages in the Spectre 35 Trophy!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463755807",
+      "is_external_url": true,
+      "author": "CyberStonka",
+      "contents": "The F-35, Su-35S and J-35 are quite a sight as they climb through a snowstorm! Why not give the stars of the Spectre 35 major update a fresh coat of paint for the New Year?The Spectre 35 trophy features camouflages for almost every top-tier aircraft introduced in the update, including all but one of the F-35s. You’ll also find new designs for lower-rank aircraft and a wide range of ground vehicles...",
+      "feedlabel": "Community Announcements",
+      "date": 1798038263,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390
+    },
+    {
       "gid": "1852363463754883",
       "title": "Get 50% Off a Wide Range of Packs during the Steam Winter Sale!",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754883",
@@ -150,19 +163,6 @@
       "contents": "Четвёртый этап тестирования пехоты War Thunder принесёт не только новый режим «Противостояние», но и ряд изменений, направленных на улучшение управления и восприятия происходящего на поле боя. Gaijin Entertainment отдельно поработала над звуковой системой, которая должна помочь точнее определять положение противников и союзников. Разработчики улучшили вертикальное позиционирование звуков перемещен...",
       "feedlabel": "PlayGround.ru - официальная группа",
       "date": 1797830188,
-      "feedname": "PlayGround.ru - официальная группа",
-      "feed_type": 0,
-      "appid": 236390
-    },
-    {
-      "gid": "1852363463746261",
-      "title": "В War Thunder начнётся четвёртый этап тестирования пехоты - разработчики представили масштабный режим \"Противостояние\"",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463746261",
-      "is_external_url": true,
-      "author": "",
-      "contents": "Gaijin Entertainment готовит четвёртый этап закрытого бета-тестирования пехотных боёв War Thunder. Его запуск запланирован на следующую неделю, а главным нововведением станет режим «Противостояние», рассчитанный на продолжительные сражения с более сложной тактической составляющей. В отличие от коротких матчей за несколько точек, здесь командам предстоит постепенно продвигаться по большой карте, за...",
-      "feedlabel": "PlayGround.ru - официальная группа",
-      "date": 1797826751,
       "feedname": "PlayGround.ru - официальная группа",
       "feed_type": 0,
       "appid": 236390
