@@ -81,6 +81,22 @@
   ],
   "war_thunder": [
     {
+      "gid": "1852363463762609",
+      "title": "Update 2.63.0.47",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762609",
+      "is_external_url": true,
+      "author": "Yuki",
+      "contents": "AircraftF-35 (all variants) — insufficient yaw stability has been corrected, it used to lead to flow separation and stalls in sharp maneuvers.☢F-16CM — a bug that caused the countermeasure loadout to have only flares and no chaff has been fixed.AIM-9X Block 2, IRIS-T (all variants), R-74М2, ASRAAM, MICA IR, FB-10, PL-10, Python-5 AAMs — the angular range of the countermeasure detection channel res...",
+      "feedlabel": "Community Announcements",
+      "date": 1798203336,
+      "feedname": "steam_community_announcements",
+      "feed_type": 1,
+      "appid": 236390,
+      "tags": [
+        "patchnotes"
+      ]
+    },
+    {
       "gid": "1852363463759392",
       "title": "Happy Holidays, Merry Christmas and a Happy New Year!",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759392",
@@ -147,25 +163,6 @@
       "feedname": "steam_community_announcements",
       "feed_type": 1,
       "appid": 236390
-    },
-    {
-      "gid": "1852363463754686",
-      "title": "Trade Your Tracks for Skis in the New Year’s Aerosledge Event!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754686",
-      "is_external_url": true,
-      "author": "Blitzkrieg Wulf",
-      "contents": "❄ What has four skis, an aircraft engine and a machine gun on the roof? This New Year, take the controls of the NKL-26, one of World War II’s most unusual combat vehicles! ❄From December 23rd (11:00 GMT) until January 2nd (11:00 GMT). How to play Open Events & Tournaments, select “Aerosledge” and click “Take part”. You’ll recognize \\ from Ground Battles. There are three points to capture, but this...",
-      "feedlabel": "Community Announcements",
-      "date": 1798020914,
-      "feedname": "steam_community_announcements",
-      "feed_type": 1,
-      "appid": 236390,
-      "tags": [
-        "mod_reviewed",
-        "ModAct_1526778620_1798022131_0",
-        "ModAct_1526778620_1798025293_4",
-        "mod_require_rereview"
-      ]
     }
   ],
   "dead_by_daylight": [
